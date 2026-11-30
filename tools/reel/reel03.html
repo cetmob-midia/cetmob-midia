@@ -1,0 +1,160 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: R; src: url('file:///usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf'); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #2c2793; }
+body { font-family: R, sans-serif; color: #fff; position: relative; }
+.bars { position: absolute; top: 0; right: 96px; display: flex; gap: 18px; align-items: flex-start; z-index: 5; }
+.bars i { display: block; width: 28px; border-radius: 0 0 8px 8px; }
+.scene { position: absolute; inset: 0; display: none; }
+.scene.on { display: block; }
+.k { position: absolute; left: 90px; top: 300px; font-size: 38px; font-weight: 700; letter-spacing: 4px; color: #fc8b3f; text-transform: uppercase; }
+.big { position: absolute; left: 90px; right: 90px; font-size: 112px; font-weight: 800; line-height: 1.02; letter-spacing: -2px; }
+.mid { position: absolute; left: 90px; right: 90px; font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -1px; }
+.txt { position: absolute; left: 90px; right: 110px; font-size: 48px; line-height: 1.32; color: #dcdaf3; }
+.o { color: #fc8b3f; }
+.b { color: #6fb3e3; }
+.chip { position: absolute; left: 90px; right: 90px; border: 5px solid #fc8b3f; border-radius: 26px; padding: 26px 36px; font-size: 44px; line-height: 1.3; }
+.tags { position:absolute; left:90px; right:90px; display:flex; flex-direction:column; gap:28px; }
+.tags span { border:4px solid #3488c1; border-radius:34px; padding:24px 36px; font-size:44px; font-weight:600; line-height:1.25; }
+/* mapa da linha */
+.seg { position: absolute; left: 186px; width: 18px; border-radius: 9px; }
+.st { position: absolute; left: 150px; display: flex; align-items: center; gap: 44px; }
+.st i { width: 90px; height: 90px; border-radius: 50%; background: #2c2793; border: 14px solid #fff; flex: 0 0 90px; }
+.st span { font-size: 56px; font-weight: 800; line-height: 1.05; }
+.st small { display: block; font-size: 36px; font-weight: 500; color: #b9b6e6; margin-top: 6px; }
+.lbl { position: absolute; left: 270px; font-size: 40px; font-weight: 700; padding: 10px 26px; border-radius: 30px; }
+/* capacidade */
+.row { position: absolute; left: 90px; right: 90px; }
+.row h4 { font-size: 50px; font-weight: 800; margin-bottom: 8px; }
+.row p { font-size: 38px; color: #b9b6e6; margin-bottom: 22px; }
+.icons { display: flex; flex-wrap: nowrap; gap: 8px; }
+.bu { gap: 14px; }
+.icons i { display: block; height: 46px; border-radius: 10px; }
+.tr i { width: 40px; background: #6fb3e3; }
+.tr i.gap { width: 20px; background: transparent; }
+.bu i { width: 130px; background: #fc8b3f; }
+.res { font-size: 64px; font-weight: 800; margin-top: 20px; }
+.formula { position: absolute; left: 90px; right: 90px; background: #f6f5fb; color: #1b1849; border-radius: 26px; padding: 30px 36px; font-size: 44px; font-weight: 700; line-height: 1.3; }
+</style></head>
+<body>
+<div class="bars"><i style="background:#fc8b3f;height:200px"></i><i style="background:#3488c1;height:150px"></i><i style="background:#fc8b3f;height:95px"></i></div>
+
+<div class="scene" id="s1">
+  <div class="k" id="s1k">RMPA · Trensurb · 28 e 29/11</div>
+  <div class="big" id="s1a" style="top:420px">Quando o trem para,</div>
+  <div class="big o" id="s1b" style="top:700px">quem leva os passageiros?</div>
+</div>
+
+<div class="scene" id="s2">
+  <div class="k">O que aconteceu</div>
+  <div class="seg" id="s2l1" style="top:470px;height:420px;background:#3488c1"></div>
+  <div class="seg" id="s2l2" style="top:890px;height:430px;background:repeating-linear-gradient(#fc8b3f 0 34px, transparent 34px 54px)"></div>
+  <div class="st" id="s2m" style="top:425px"><i></i><div><span>Mercado</span><small>Porto Alegre</small></div></div>
+  <div class="lbl" id="s2tl" style="top:640px;background:#3488c1">trem · 5h às 23h</div>
+  <div class="st" id="s2v" style="top:845px"><i style="border-color:#fc8b3f"></i><div><span>Mathias Velho</span><small>Canoas · troca para o ônibus</small></div></div>
+  <div class="lbl" id="s2bl" style="top:1060px;background:#fc8b3f;color:#2c2793">ônibus · 12 estações sem trem</div>
+  <div class="st" id="s2n" style="top:1275px"><i></i><div><span>Novo Hamburgo</span></div></div>
+  <div class="txt" id="s2t" style="top:1430px;font-size:38px;color:#b9b6e6">Sábado (28/11) e domingo (29/11) · ônibus sem custo extra</div>
+</div>
+
+<div class="scene" id="s3">
+  <div class="k">Por quê</div>
+  <div class="mid" id="s3a" style="top:390px">Obra do DNIT no viaduto da BR&#8209;116 sobre a via férrea</div>
+  <svg id="s3s" style="position:absolute;left:90px;top:700px" width="900" height="380" viewBox="0 0 900 380">
+    <!-- via férrea (vista em planta simplificada, de lado) -->
+    <rect x="0" y="300" width="900" height="14" rx="7" fill="#6fb3e3"/>
+    <rect x="0" y="336" width="900" height="14" rx="7" fill="#6fb3e3"/>
+    <g stroke="#6fb3e3" stroke-width="6"><line x1="60" y1="300" x2="60" y2="350"/><line x1="160" y1="300" x2="160" y2="350"/><line x1="260" y1="300" x2="260" y2="350"/><line x1="360" y1="300" x2="360" y2="350"/><line x1="460" y1="300" x2="460" y2="350"/><line x1="560" y1="300" x2="560" y2="350"/><line x1="660" y1="300" x2="660" y2="350"/><line x1="760" y1="300" x2="760" y2="350"/><line x1="860" y1="300" x2="860" y2="350"/></g>
+    <!-- rede aérea -->
+    <line x1="0" y1="200" x2="900" y2="200" stroke="#dcdaf3" stroke-width="4" stroke-dasharray="14 10"/>
+    <!-- viaduto -->
+    <rect x="250" y="70" width="400" height="56" rx="10" fill="#fc8b3f"/>
+    <rect x="290" y="126" width="40" height="174" fill="#fc8b3f" opacity=".75"/>
+    <rect x="570" y="126" width="40" height="174" fill="#fc8b3f" opacity=".75"/>
+    <text x="450" y="108" text-anchor="middle" font-family="R" font-size="34" font-weight="800" fill="#2c2793">BR-116 · km 259</text>
+    <text x="0" y="186" font-family="R" font-size="30" fill="#dcdaf3">rede aérea</text>
+    <text x="0" y="290" font-family="R" font-size="30" fill="#6fb3e3">trilhos da Trensurb</text>
+  </svg>
+  <div class="txt" id="s3t" style="top:1130px">Serviço feito acima dos trilhos e da rede elétrica: a circulação foi interrompida para <b style="color:#fff">preservar a segurança</b> de passageiros e trabalhadores.</div>
+  <div class="txt" id="s3v" style="top:1410px;font-size:36px;color:#b9b6e6">Canoas · Lote 1 de melhorias da BR&#8209;116 · pista com estreitamento até 5h de 30/11</div>
+</div>
+
+<div class="scene" id="s4">
+  <div class="k">A conta do engenheiro</div>
+  <div class="formula" id="s4f" style="top:380px">Capacidade (pessoas/h) =<br>partidas por hora × lugares por veículo</div>
+  <div class="row" id="s4r1" style="top:650px">
+    <h4 class="b">Trem a cada 15 min (sábado)</h4>
+    <p>4 partidas/h × trens de 4 carros</p>
+    <div class="icons tr"><i></i><i></i><i></i><i></i><i class="gap"></i><i></i><i></i><i></i><i></i><i class="gap"></i><i></i><i></i><i></i><i></i><i class="gap"></i><i></i><i></i><i></i><i></i></div>
+    <div class="res b">16 carros por hora</div>
+  </div>
+  <div class="row" id="s4r2" style="top:1020px">
+    <h4 class="o">Ônibus a cada 10 min</h4>
+    <p>6 partidas/h × 1 ônibus</p>
+    <div class="icons bu"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="res o">6 ônibus por hora</div>
+  </div>
+  <div class="txt" id="s4t" style="top:1360px;font-size:40px;color:#fff">Carro de trem e ônibus têm lotações diferentes: compare <b class="o">pessoas por hora</b>, não veículos.</div>
+</div>
+
+<div class="scene" id="s5">
+  <div class="k">Lição de engenharia</div>
+  <div class="mid" id="s5a" style="top:390px">A ponte de ônibus se dimensiona pela demanda do trem</div>
+  <div class="tags" id="s5g" style="top:720px"><span>quantos passageiros por hora no trecho?</span><span>quantos ônibus, a que intervalo?</span><span>onde ficam as paradas e a troca?</span></div>
+  <div class="txt" id="s5c" style="top:1200px;font-size:42px;color:#fff">No CETMob: <b class="o">Transporte Público de Passageiros</b>, <b class="o">Infraestrutura e Operação de Transportes</b> e <b class="o">Planejamento de Transportes</b>.</div>
+</div>
+
+<div class="scene" id="s6">
+  <img id="s6logo" src="../assets/CETMob-logo-extenso-horizontal-BRANCO.svg" style="position:absolute;left:90px;top:620px;width:900px">
+  <div class="mid" id="s6h" style="top:1010px;font-size:60px">@ufpel_uergs.cetmob</div>
+  <div class="txt" id="s6t" style="top:1110px;font-size:40px">Mobilidade urbana, toda semana · Fontes na legenda</div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);
+function show(el, t, t0, dur = .45, dy = 50) {
+  const p = eo((t - t0) / dur);
+  el.style.opacity = p;
+  el.style.transform = `translateY(${(1 - p) * dy}px)`;
+}
+function grow(el, t, t0, dur = .6) {
+  const p = eo((t - t0) / dur);
+  el.style.transformOrigin = 'top';
+  el.style.transform = `scaleY(${p})`;
+}
+function pop(list, t, t0, step) { [...list].forEach((c, i) => { const p = eo((t - t0 - i * step) / .25); c.style.opacity = p; c.style.transform = `scale(${.6 + .4 * p})`; }); }
+function sceneFade(D, t) { document.querySelector('.scene.on').style.opacity = cl((D - t) / .3); }
+const S = {
+  s1: { D: 4.2, f(t) { show($('s1k'), t, .1); show($('s1a'), t, .35); show($('s1b'), t, 1.5); } },
+  s2: { D: 6.0, f(t) {
+      show($('s2m'), t, .1); grow($('s2l1'), t, .4); show($('s2tl'), t, .8);
+      show($('s2v'), t, 1.2); grow($('s2l2'), t, 1.7); show($('s2bl'), t, 2.1);
+      show($('s2n'), t, 2.6); show($('s2t'), t, 3.4);
+    } },
+  s3: { D: 6.4, f(t) { show($('s3a'), t, .15); show($('s3s'), t, 1.0); show($('s3t'), t, 2.2); show($('s3v'), t, 3.6); } },
+  s4: { D: 7.4, f(t) {
+      show($('s4f'), t, .15); show($('s4r1'), t, 1.4);
+      pop($('s4r1').querySelectorAll('.icons i:not(.gap)'), t, 1.8, .06);
+      show($('s4r2'), t, 3.2);
+      pop($('s4r2').querySelectorAll('.icons i'), t, 3.6, .12);
+      show($('s4t'), t, 5.0);
+    } },
+  s5: { D: 6.4, f(t) {
+      show($('s5a'), t, .15);
+      [...$('s5g').children].forEach((c, i) => show(c, t, 1.1 + i * .6, .4, 30));
+      show($('s5c'), t, 3.2);
+    } },
+  s6: { D: 3.0, f(t) { show($('s6logo'), t, .1); show($('s6h'), t, .6); show($('s6t'), t, 1.0); } },
+};
+window.render = (id, t) => {
+  document.querySelectorAll('.scene').forEach(s => s.classList.toggle('on', s.id === id));
+  S[id].f(t);
+  if (id !== 's6') sceneFade(S[id].D, t); else document.querySelector('.scene.on').style.opacity = 1;
+};
+window.SCENES = Object.fromEntries(Object.entries(S).map(([k, v]) => [k, v.D]));
+</script>
+</body></html>

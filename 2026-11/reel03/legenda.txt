@@ -1,0 +1,13 @@
+Quando o trem para, quem leva os passageiros? 🚆🚌
+
+No sábado (28/11) e no domingo (29/11), a Trensurb circulou só entre as estações Mercado (Porto Alegre) e Mathias Velho (Canoas). Entre Mathias Velho e Novo Hamburgo, 12 estações ficaram sem trem e o trajeto foi feito por ônibus, sem custo extra. O motivo: obras do DNIT no viaduto da BR-116 sobre a via férrea, no km 259, em Canoas, parte do Lote 1 de melhorias da rodovia. A interrupção foi adotada para preservar a segurança de passageiros e trabalhadores.
+
+A conta do engenheiro: capacidade = partidas por hora × lugares por veículo. No sábado, com trem a cada 15 min, passaram 4 trens de 4 carros por hora (16 carros). Os ônibus saíam a cada 10 min, ou seja, 6 ônibus por hora. Carro de trem e ônibus têm lotações diferentes, então a comparação certa é em pessoas por hora, não em número de veículos. O Correio do Povo relatou ônibus lotados e espera em algumas estações no início da manhã de sábado.
+
+Lição de engenharia: a ponte de ônibus (o "transbordo") se dimensiona pela demanda do trem: passageiros por hora no trecho, frota e intervalo, paradas e ponto de troca. No CETMob, isso é conteúdo de Transporte Público de Passageiros, Infraestrutura e Operação de Transportes e Planejamento de Transportes.
+
+💬 Você usou o trem ou o ônibus no fim de semana? Como foi a troca em Mathias Velho?
+
+Fontes: Diário do Transporte (23/11 e 27/11/2026); ABC+ (25/11 e 28/11/2026); Agora RS (27/11/2026); Correio do Povo (28/11/2026).
+
+#MobilidadeUrbana #Trensurb #RMPA #Canoas #NovoHamburgo #TransportePúblico #PlanejamentoDeTransportes #EngenhariaDeTransporte #CETMob #UFPel #UERGS
