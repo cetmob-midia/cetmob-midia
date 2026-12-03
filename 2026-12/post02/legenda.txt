@@ -1,0 +1,13 @@
+Pedir um carro pelo app e vir sem motorista? 🚗🤖
+
+Em 02/12, a Motional e a Uber abriram em Las Vegas (EUA) viagens em robotáxis sem ninguém ao volante. Quem pede UberX, Uber Electric, Comfort ou Comfort Electric na área atendida pode ser pareado com um Hyundai IONIQ 5 100% elétrico, sem custo extra, e pode recusar e pedir um carro comum. É operação comercial de nível SAE 4: o carro dirige sozinho, mas só dentro da área e das condições validadas. Tamanho da frota e horários não foram divulgados.
+
+Como funciona: mais de 30 sensores (câmeras, radar e LiDAR) dão visão de 360°. Um computador de bordo reconhece semáforos, cones, veículos, pedestres e ciclistas, e o passageiro vê essa leitura na tela. A empresa está trocando módulos separados de percepção, decisão e controle por um planejamento de movimento aprendido "ponta a ponta", e os dados da frota vão à nuvem para garimpar situações raras e treinar o sistema. Antes de tirar o motorista, foram mais de 1 milhão de milhas (≈1,6 milhão de km) autônomas na cidade, um piloto supervisionado desde 2022 e uma avaliação da TÜV SÜD sobre o caso de segurança.
+
+Lição de engenharia: autonomia é sensor + algoritmo + controle + validação. E escalar depende de custo: a empresa diz que espera sensores e computadores mais baratos para ampliar a frota. No CETMob, isso aparece em Sistemas Inteligentes de Transporte, Introdução ao Controle e Automação, Programação voltada à Mobilidade e Segurança Viária.
+
+💬 Você entraria num carro sem motorista? O que precisaria ser provado antes?
+
+Fontes: Uber e Motional, comunicado (02/12/2026); FOX5 Las Vegas e KSNV News 3 (02/12/2026); Motional, site oficial (tecnologia); Hyundai Motor Group, newsroom (16/01/2026); Axios (25/11/2026).
+
+#MobilidadeUrbana #VeículosAutônomos #Robotáxi #TecnologiaNoTransporte #SistemasInteligentesDeTransporte #SegurançaViária #LasVegas #EngenhariaDeTransporte #CETMob #UFPel #UERGS

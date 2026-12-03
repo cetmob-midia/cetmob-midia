@@ -1,0 +1,5 @@
+slide01: Capa azul-marinho com a pergunta "Pedir um carro pelo app e vir sem motorista?", ilustração de um carro com anéis de detecção ao redor e os destaques: início 02/12, nível SAE 4, mais de 30 sensores.
+slide02: Quatro cartões com números do robotáxi da Motional em Las Vegas: mais de 30 sensores, nível 4, 1 milhão de milhas autônomas e o modelo elétrico IONIQ 5; nota sobre o pareamento pela Uber sem custo extra.
+slide03: Fluxo em quatro etapas de como o robotáxi decide: perceber, reconhecer, planejar e aprender com a frota.
+slide04: Olhar de engenharia: avaliação independente, domínio operacional e custo versus escala, com as disciplinas do CETMob relacionadas.
+slide05: Linha do tempo de 2022 a 02/12/2026 e próxima geração sem data oficial, pergunta para comentários e fontes.
