@@ -1,0 +1,5 @@
+slide01: Capa azul-marinho com a pergunta "100 ônibus elétricos: quanta energia isso pede?", ilustração de um ônibus ligado a um carregador e os destaques: 100 ônibus, financiamento de R$ 447,7 milhões e prazo encerrado em 25/11.
+slide02: Quatro cartões sobre o E-Bus POA: 100 ônibus padron e articulados, carregadores de 240 e 320 kW, financiamento do Fundo Clima/BNDES e recarga chave na mão; nota explicando que consulta de preços não é licitação.
+slide03: Dados de dois anos dos ônibus elétricos em Porto Alegre: 12 ônibus, 1,3 milhão de km, consumo médio de 1,29 kWh por km e 2,8 milhões de passageiros.
+slide04: Olhar de engenharia com a conta de recarga: cerca de 150 km e 190 kWh por ônibus por dia e ordem de grandeza de 19 MWh por dia para 100 ônibus, com as disciplinas do CETMob relacionadas.
+slide05: Linha do tempo de agosto de 2024 a 25/11/2026 e próximas etapas sem data oficial, pergunta para comentários e fontes.

@@ -1,0 +1,13 @@
+100 ônibus elétricos para Porto Alegre: quanta energia isso pede? ⚡🚌
+
+Em 25/11 terminou o prazo da consulta de preços do projeto E-Bus POA, com uma chamada para 100 ônibus elétricos novos de fabricação nacional (padron e articulados) e outra para a recarga, com carregadores de referência de 240 e 320 kW. A recarga é "chave na mão": projeto, obra, ligação com a distribuidora, integração com os ônibus e testes. O dinheiro vem do Fundo Clima/BNDES, até R$ 447,7 milhões, em contrato de julho de 2026. Consulta de preços não é licitação: os valores servem de referência. Pelo modelo, as operadoras compram e a prefeitura paga a parte subsidiada direto ao fornecedor. Ao fim dos contratos, os ônibus voltam ao município. A análise das propostas e a compra ainda não têm data oficial.
+
+Para dimensionar a nova frota, o melhor dado é o da operação real. Em dois anos, os 12 elétricos que rodam na Capital desde agosto de 2024 fizeram 1,3 milhão de km e consumiram 1.686.874 kWh: média de 1,29 kWh/km. Conta de bolso: ≈150 km por ônibus por dia dão ≈190 kWh, cerca de 50 min num carregador de 240 kW no caso ideal. Para 100 ônibus, a ordem de grandeza é de 19 MWh por dia, e os articulados gastam mais.
+
+Lição de engenharia: eletrificar não é só trocar o veículo. É dimensionar energia, potência, garagem, conexão à rede e horários de recarga junto com a operação. No CETMob, isso aparece em Transporte Público de Passageiros, Mobilidade Urbana e Sustentável, Infraestrutura e Operação de Transportes 1 e 2 e Planejamento de Transportes.
+
+💬 Onde você instalaria os carregadores: na garagem ou nos terminais?
+
+Fontes: Prefeitura de Porto Alegre/SMMU (20/08/2026 e 25/11/2026); Diário do Transporte (04/11/2026 e 21/11/2026); O Sul (07/11/2026).
+
+#MobilidadeUrbana #ÔnibusElétrico #Eletromobilidade #TransportePúblico #PortoAlegre #RMPA #MobilidadeSustentável #EngenhariaDeTransporte #CETMob #UFPel #UERGS
