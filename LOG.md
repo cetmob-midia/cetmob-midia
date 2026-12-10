@@ -8,5 +8,6 @@
 | reel03 | 2026-11-30 | Reel | Trensurb parcial (28–29/11): ônibus-ponte Mathias Velho–Novo Hamburgo por obra do DNIT no viaduto da BR-116 (km 259, Canoas); capacidade trem × ônibus | Local | 18223658023358287 |
 | post02 | 2026-12-03 | Carrossel | Tecnologia: robotáxi sem motorista da Motional na Uber em Las Vegas (IONIQ 5, nível SAE 4, 30+ sensores) | Internacional | 18113222159461473 |
 | post03 | 2026-12-07 | Carrossel | E-Bus POA: consulta de preços de 100 ônibus elétricos e recarga (240/320 kW, R$ 447,7 mi Fundo Clima/BNDES); conta de energia com 1,29 kWh/km da frota atual | Local | 18138048166827145 |
+| reel04 | 2026-12-10 | Reel | Tecnologia: táxi aéreo elétrico Archer Midnight em voos de teste pilotados em Los Angeles (eVTOL, 12 rotores, 4 passageiros; vertiportos para LA28) | Internacional | 17947550982389503 |
 
 Linhas marcadas como **EXTRA** são publicações avulsas e não contam para a regra de duplicidade semanal das tarefas agendadas.
