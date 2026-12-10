@@ -1,0 +1,144 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: R; src: url('file:///usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf'); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #2c2793; }
+body { font-family: R, sans-serif; color: #fff; position: relative; }
+.bars { position: absolute; top: 0; right: 96px; display: flex; gap: 18px; align-items: flex-start; z-index: 5; }
+.bars i { display: block; width: 28px; border-radius: 0 0 8px 8px; }
+.scene { position: absolute; inset: 0; display: none; }
+.scene.on { display: block; }
+.k { position: absolute; left: 90px; top: 300px; font-size: 38px; font-weight: 700; letter-spacing: 4px; color: #fc8b3f; text-transform: uppercase; }
+.big { position: absolute; left: 90px; right: 90px; font-size: 118px; font-weight: 800; line-height: 1.02; letter-spacing: -2px; }
+.mid { position: absolute; left: 90px; right: 90px; font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -1px; }
+.txt { position: absolute; left: 90px; right: 110px; font-size: 48px; line-height: 1.32; color: #dcdaf3; }
+.o { color: #fc8b3f; }
+.b { color: #6fb3e3; }
+.foot { position: absolute; left: 90px; bottom: 380px; display: flex; align-items: center; gap: 22px; }
+.foot img { height: 70px; }
+/* linha */
+.line { position: absolute; left: 160px; top: 640px; width: 14px; background: #3488c1; border-radius: 7px; }
+.st { position: absolute; left: 132px; display: flex; align-items: center; gap: 40px; }
+.st i { width: 70px; height: 70px; border-radius: 50%; background: #2c2793; border: 12px solid #fff; flex: 0 0 70px; }
+.st span { font-size: 54px; font-weight: 700; }
+.chip { position: absolute; left: 90px; border: 5px solid #fc8b3f; border-radius: 26px; padding: 26px 36px; font-size: 44px; line-height: 1.3; }
+.prog { position: absolute; left: 90px; right: 90px; height: 64px; border-radius: 32px; background: rgba(255,255,255,.14); overflow: hidden; }
+.prog b { display: block; height: 100%; width: 0; background: #fc8b3f; }
+.quote { position: absolute; left: 90px; right: 90px; border-left: 14px solid #fc8b3f; padding-left: 44px; }
+.neq { font-size: 150px; font-weight: 800; color: #fc8b3f; }
+</style><style>
+.sens { position:absolute; left:90px; right:90px; display:flex; align-items:baseline; gap:34px; }
+.sens b { font-size:170px; font-weight:800; line-height:1; width:190px; text-align:right; }
+.sens span { font-size:58px; font-weight:700; }
+.tags { position:absolute; left:90px; right:90px; display:flex; flex-direction:column; gap:30px; }
+.tags span { border:4px solid #3488c1; border-radius:34px; padding:26px 38px; font-size:46px; font-weight:600; line-height:1.25; }
+.step { position:absolute; left:90px; right:90px; display:flex; gap:40px; align-items:flex-start; }
+.step > b { flex:0 0 120px; height:120px; border-radius:50%; background:#fc8b3f; color:#2c2793; font-size:72px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+.step h4 { font-size:58px; font-weight:800; line-height:1.1; margin-bottom:12px; }
+.step p { font-size:42px; line-height:1.3; color:#dcdaf3; }
+</style><style>
+.plane { position:absolute; left:90px; right:90px; top:380px; height:380px; }
+.legend { position:absolute; left:90px; right:90px; display:flex; gap:40px; font-size:36px; font-weight:600; }
+.legend span::before { content:''; display:inline-block; width:30px; height:30px; border-radius:50%; margin-right:14px; vertical-align:-4px; background:var(--c); }
+.q { position:absolute; left:90px; right:90px; display:flex; flex-direction:column; gap:26px; }
+.q span { font-size:46px; font-weight:700; line-height:1.2; padding-left:40px; border-left:10px solid #3488c1; }
+</style></head>
+<body>
+<div class="bars"><i style="background:#fc8b3f;height:200px"></i><i style="background:#3488c1;height:150px"></i><i style="background:#fc8b3f;height:95px"></i></div>
+
+<div class="scene" id="s1">
+  <div class="k" id="s1k">Tecnologia no mundo · Los Angeles (EUA)</div>
+  <div class="big" id="s1a" style="top:420px">1 hora de trânsito em 10 a 20 min</div>
+  <div class="big o" id="s1b" style="top:800px">pelo ar?</div>
+</div>
+
+<div class="scene" id="s2">
+  <div class="k">Anúncio de 30/11/2026</div>
+  <div class="mid" id="s2a" style="top:390px">Táxi aéreo elétrico faz o 1º voo pilotado em LA</div>
+  <div class="txt" id="s2t" style="top:640px">A Archer começou os testes do <b style="color:#fff">Midnight</b> a partir do aeroporto de Hawthorne. Nas próximas semanas e meses, os voos seguem para outros aeroportos da região.</div>
+  <div class="chip" id="s2c" style="top:1020px">Antes: <b>7 cidades e mais de 480 km</b><br>na Califórnia do Norte, em 3 meses</div>
+  <div class="txt" id="s2v" style="top:1290px;font-size:40px;color:#b9b6e6">Espaço aéreo compartilhado com 3 aeroportos internacionais</div>
+</div>
+
+<div class="scene" id="s3">
+  <div class="k">Como funciona</div>
+  <svg class="plane" id="s3p" viewBox="0 0 900 380">
+  <rect x="0" y="150" width="900" height="64" rx="32" fill="#ffffff"/>
+  <rect x="63" y="70" width="14" height="230" rx="7" fill="#8f8bd6"/><rect x="198" y="70" width="14" height="230" rx="7" fill="#8f8bd6"/><rect x="333" y="70" width="14" height="230" rx="7" fill="#8f8bd6"/><rect x="553" y="70" width="14" height="230" rx="7" fill="#8f8bd6"/><rect x="688" y="70" width="14" height="230" rx="7" fill="#8f8bd6"/><rect x="823" y="70" width="14" height="230" rx="7" fill="#8f8bd6"/>
+  <rect x="418" y="10" width="64" height="360" rx="32" fill="#ffffff"/>
+  <path d="M450 330 L360 378 M450 330 L540 378" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  <g class="rt"><circle cx="70" cy="70" r="58" fill="none" stroke="#fc8b3f" stroke-width="8"/><circle cx="70" cy="70" r="12" fill="#fc8b3f"/></g><g class="rt"><circle cx="205" cy="70" r="58" fill="none" stroke="#fc8b3f" stroke-width="8"/><circle cx="205" cy="70" r="12" fill="#fc8b3f"/></g><g class="rt"><circle cx="340" cy="70" r="58" fill="none" stroke="#fc8b3f" stroke-width="8"/><circle cx="340" cy="70" r="12" fill="#fc8b3f"/></g><g class="rt"><circle cx="560" cy="70" r="58" fill="none" stroke="#fc8b3f" stroke-width="8"/><circle cx="560" cy="70" r="12" fill="#fc8b3f"/></g><g class="rt"><circle cx="695" cy="70" r="58" fill="none" stroke="#fc8b3f" stroke-width="8"/><circle cx="695" cy="70" r="12" fill="#fc8b3f"/></g><g class="rt"><circle cx="830" cy="70" r="58" fill="none" stroke="#fc8b3f" stroke-width="8"/><circle cx="830" cy="70" r="12" fill="#fc8b3f"/></g><g class="rl"><circle cx="70" cy="300" r="50" fill="none" stroke="#6fb3e3" stroke-width="8"/><circle cx="70" cy="300" r="11" fill="#6fb3e3"/></g><g class="rl"><circle cx="205" cy="300" r="50" fill="none" stroke="#6fb3e3" stroke-width="8"/><circle cx="205" cy="300" r="11" fill="#6fb3e3"/></g><g class="rl"><circle cx="340" cy="300" r="50" fill="none" stroke="#6fb3e3" stroke-width="8"/><circle cx="340" cy="300" r="11" fill="#6fb3e3"/></g><g class="rl"><circle cx="560" cy="300" r="50" fill="none" stroke="#6fb3e3" stroke-width="8"/><circle cx="560" cy="300" r="11" fill="#6fb3e3"/></g><g class="rl"><circle cx="695" cy="300" r="50" fill="none" stroke="#6fb3e3" stroke-width="8"/><circle cx="695" cy="300" r="11" fill="#6fb3e3"/></g><g class="rl"><circle cx="830" cy="300" r="50" fill="none" stroke="#6fb3e3" stroke-width="8"/><circle cx="830" cy="300" r="11" fill="#6fb3e3"/></g>
+</svg>
+  <div class="legend" id="s3l" style="top:800px"><span style="--c:#fc8b3f">6 rotores que inclinam</span><span style="--c:#6fb3e3">6 de sustentação</span></div>
+  <div class="txt" id="s3a" style="top:900px;font-size:44px"><b style="color:#fff">Decolagem vertical:</b> os 12 rotores elétricos levantam a aeronave.</div>
+  <div class="txt" id="s3b" style="top:1080px;font-size:44px"><b style="color:#fff">Cruzeiro:</b> os 6 dianteiros inclinam e empurram, a asa sustenta e os traseiros travam para reduzir o arrasto.</div>
+  <div class="txt" id="s3c" style="top:1320px;font-size:40px;color:#b9b6e6">6 conjuntos de baterias independentes na asa · cauda em V</div>
+</div>
+
+<div class="scene" id="s4">
+  <div class="k">Números de projeto</div>
+  <div class="sens" id="s4a" style="top:400px"><b>4</b><span>passageiros + piloto</span></div>
+  <div class="sens" id="s4b" style="top:640px"><b class="o">32</b><span>km por viagem, em voos seguidos</span></div>
+  <div class="sens" id="s4c" style="top:880px"><b>10</b><span>min de recarga entre voos</span></div>
+  <div class="sens" id="s4d" style="top:1120px"><b class="o">45</b><span>dBA no solo, em cruzeiro a ~610 m</span></div>
+  <div class="txt" id="s4t" style="top:1380px;font-size:38px;color:#b9b6e6">Valores informados pelo fabricante (meta de projeto)</div>
+</div>
+
+<div class="scene" id="s5">
+  <div class="k">Em que estágio está</div>
+  <div class="mid" id="s5a" style="top:390px">Voo de teste, <span class="o">ainda sem passageiros</span></div>
+  <div class="txt" id="s5t" style="top:620px">A certificação de tipo pela FAA, a autoridade de aviação dos EUA, está em andamento. A meta da Archer é operar nos Jogos Olímpicos de LA 2028.</div>
+  <div class="chip" id="s5c" style="top:990px">Vertiportos planejados: <b>SoFi Stadium,<br>USC, Hollywood Burbank e L.A. LIVE</b></div>
+  <div class="txt" id="s5v" style="top:1300px;font-size:40px;color:#b9b6e6">Sem data oficial para o serviço comercial</div>
+</div>
+
+<div class="scene" id="s6">
+  <div class="k">Lição de engenharia</div>
+  <div class="mid" id="s6a" style="top:390px">Modo novo, perguntas de sempre</div>
+  <div class="q" id="s6q" style="top:600px"><span>Quantas pessoas por hora?</span><span>Onde ficam os vertiportos e como chegar a eles?</span><span>Quanta energia exige a recarga rápida?</span></div>
+  <div class="txt" id="s6c" style="top:1000px;font-size:42px;color:#fff">No CETMob, isso é conteúdo de<br><b class="o">Planejamento de Transportes</b>,<br><b class="o">Sistemas Inteligentes de Transporte</b> e<br><b class="o">Mobilidade Urbana e Sustentável</b>.</div>
+</div>
+
+<div class="scene" id="s7">
+  <img id="s7logo" src="../assets/CETMob-logo-extenso-horizontal-BRANCO.svg" style="position:absolute;left:90px;top:620px;width:900px">
+  <div class="mid" id="s7h" style="top:1010px;font-size:60px">@ufpel_uergs.cetmob</div>
+  <div class="txt" id="s7t" style="top:1110px;font-size:40px">Mobilidade urbana, toda semana · Fontes na legenda</div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);
+function show(el, t, t0, dur = .45, dy = 50) {
+  const p = eo((t - t0) / dur);
+  el.style.opacity = p;
+  el.style.transform = `translateY(${(1 - p) * dy}px)`;
+}
+function sceneFade(D, t) { document.querySelector('.scene.on').style.opacity = cl((D - t) / .3); }
+const S = {
+  s1: { D: 4.2, f(t) { show($('s1k'), t, .1); show($('s1a'), t, .35); show($('s1b'), t, 1.6); } },
+  s2: { D: 5.4, f(t) { show($('s2a'), t, .15); show($('s2t'), t, .9); show($('s2c'), t, 2.1); show($('s2v'), t, 3.1); } },
+  s3: { D: 6.0, f(t) {
+      show($('s3p'), t, .1, .5, 30);
+      document.querySelectorAll('#s3p .rt circle:first-child, #s3p .rl circle:first-child').forEach(c => c.style.strokeDasharray = '40 14');
+      document.querySelectorAll('#s3p .rt circle:first-child').forEach(c => c.style.strokeDashoffset = -t * 160);
+      document.querySelectorAll('#s3p .rl circle:first-child').forEach(c => c.style.strokeDashoffset = t > 3.0 ? -3.0 * 160 : -t * 160);
+      show($('s3l'), t, .7); show($('s3a'), t, 1.3); show($('s3b'), t, 2.6); show($('s3c'), t, 4.0);
+    } },
+  s4: { D: 5.4, f(t) { ['s4a','s4b','s4c','s4d'].forEach((id, i) => show($(id), t, .15 + i * .7, .4, 30)); show($('s4t'), t, 3.2); } },
+  s5: { D: 5.4, f(t) { show($('s5a'), t, .15); show($('s5t'), t, .9); show($('s5c'), t, 2.1); show($('s5v'), t, 3.1); } },
+  s6: { D: 5.6, f(t) {
+      show($('s6a'), t, .15);
+      [...$('s6q').children].forEach((c, i) => show(c, t, .8 + i * .6, .4, 30));
+      show($('s6c'), t, 2.9);
+    } },
+  s7: { D: 3.0, f(t) { show($('s7logo'), t, .1); show($('s7h'), t, .6); show($('s7t'), t, 1.0); } },
+};
+window.render = (id, t) => {
+  document.querySelectorAll('.scene').forEach(s => s.classList.toggle('on', s.id === id));
+  S[id].f(t);
+  if (id !== 's7') sceneFade(S[id].D, t); else document.querySelector('.scene.on').style.opacity = 1;
+};
+window.SCENES = Object.fromEntries(Object.entries(S).map(([k, v]) => [k, v.D]));
+</script>
+</body></html>

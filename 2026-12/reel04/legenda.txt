@@ -1,0 +1,15 @@
+E se uma hora de trânsito virasse 10 a 20 minutos pelo ar? 🚁⚡
+
+Em 30/11, a Archer anunciou o primeiro voo pilotado do Midnight, seu táxi aéreo elétrico de decolagem vertical (eVTOL), em Los Angeles (EUA). A campanha de testes começou no aeroporto de Hawthorne, base operacional da empresa, e nas próximas semanas e meses segue para outros aeroportos da região. Antes, a aeronave voou entre 7 cidades da Califórnia do Norte, mais de 480 km em 3 meses, em espaço aéreo compartilhado com 3 aeroportos internacionais.
+
+Como funciona: são 12 rotores elétricos presos a uma asa fixa com cauda em V. Na decolagem e no pouso, os rotores levantam a aeronave. No cruzeiro, os 6 dianteiros inclinam e passam a empurrar, a asa assume a sustentação e os 6 traseiros travam para reduzir o arrasto. A energia vem de 6 conjuntos de baterias independentes na asa. Pelos dados de projeto do fabricante, leva 4 passageiros e o piloto, faz viagens seguidas de cerca de 32 km com uns 10 min de recarga entre elas e mira 45 dBA no solo em cruzeiro a ~610 m.
+
+Estágio: voo de teste, ainda sem passageiros. A certificação de tipo pela FAA, a autoridade de aviação dos EUA, está em andamento, e não há data oficial para o serviço comercial. A meta da Archer é operar nos Jogos de LA 2028, com vertiportos planejados no SoFi Stadium, na USC, em Hollywood Burbank e no L.A. LIVE.
+
+Lição de engenharia: um modo novo enfrenta as perguntas de sempre. Quantas pessoas por hora ele leva? Onde ficam os terminais e como se chega a eles? Quanta energia a recarga rápida puxa da rede? No CETMob, isso é conteúdo de Planejamento de Transportes, Sistemas Inteligentes de Transporte e Mobilidade Urbana e Sustentável.
+
+💬 Táxi aéreo é solução de mobilidade ou nicho para poucos? Conta pra gente.
+
+Fontes: Archer, comunicado via Business Wire (30/11/2026); Aerospace Testing International (01/12/2026); Interesting Engineering (01/12/2026); Archer, comunicados de 16/11/2022 (apresentação do Midnight) e de 24/08/2026 (vertiporto no L.A. LIVE); eVTOL News (VFS).
+
+#MobilidadeUrbana #MobilidadeAéreaUrbana #eVTOL #TáxiAéreo #TecnologiaNoTransporte #LosAngeles #PlanejamentoDeTransportes #EngenhariaDeTransporte #CETMob #UFPel #UERGS
