@@ -1,0 +1,182 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: R; src: url('file:///usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf'); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #2c2793; }
+body { font-family: R, sans-serif; color: #fff; position: relative; }
+.bars { position: absolute; top: 0; right: 96px; display: flex; gap: 18px; align-items: flex-start; z-index: 5; }
+.bars i { display: block; width: 28px; border-radius: 0 0 8px 8px; }
+.scene { position: absolute; inset: 0; display: none; }
+.scene.on { display: block; }
+.k { position: absolute; left: 90px; top: 300px; font-size: 38px; font-weight: 700; letter-spacing: 4px; color: #fc8b3f; text-transform: uppercase; }
+.big { position: absolute; left: 90px; right: 90px; font-size: 118px; font-weight: 800; line-height: 1.02; letter-spacing: -2px; }
+.mid { position: absolute; left: 90px; right: 90px; font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -1px; }
+.txt { position: absolute; left: 90px; right: 110px; font-size: 48px; line-height: 1.32; color: #dcdaf3; }
+.o { color: #fc8b3f; }
+.b { color: #6fb3e3; }
+.foot { position: absolute; left: 90px; bottom: 380px; display: flex; align-items: center; gap: 22px; }
+.foot img { height: 70px; }
+/* linha */
+.line { position: absolute; left: 160px; top: 640px; width: 14px; background: #3488c1; border-radius: 7px; }
+.st { position: absolute; left: 132px; display: flex; align-items: center; gap: 40px; }
+.st i { width: 70px; height: 70px; border-radius: 50%; background: #2c2793; border: 12px solid #fff; flex: 0 0 70px; }
+.st span { font-size: 54px; font-weight: 700; }
+.chip { position: absolute; left: 90px; border: 5px solid #fc8b3f; border-radius: 26px; padding: 26px 36px; font-size: 44px; line-height: 1.3; }
+.prog { position: absolute; left: 90px; right: 90px; height: 64px; border-radius: 32px; background: rgba(255,255,255,.14); overflow: hidden; }
+.prog b { display: block; height: 100%; width: 0; background: #fc8b3f; }
+.quote { position: absolute; left: 90px; right: 90px; border-left: 14px solid #fc8b3f; padding-left: 44px; }
+.neq { font-size: 150px; font-weight: 800; color: #fc8b3f; }
+</style><style>
+.sens { position:absolute; left:90px; right:90px; display:flex; align-items:baseline; gap:34px; }
+.sens b { font-size:170px; font-weight:800; line-height:1; width:190px; text-align:right; }
+.sens span { font-size:58px; font-weight:700; }
+.tags { position:absolute; left:90px; right:90px; display:flex; flex-direction:column; gap:30px; }
+.tags span { border:4px solid #3488c1; border-radius:34px; padding:26px 38px; font-size:46px; font-weight:600; line-height:1.25; }
+.step { position:absolute; left:90px; right:90px; display:flex; gap:40px; align-items:flex-start; }
+.step > b { flex:0 0 120px; height:120px; border-radius:50%; background:#fc8b3f; color:#2c2793; font-size:72px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+.step h4 { font-size:58px; font-weight:800; line-height:1.1; margin-bottom:12px; }
+.step p { font-size:42px; line-height:1.3; color:#dcdaf3; }
+</style>
+<style>
+.bar { position:absolute; left:90px; right:90px; }
+.bar .lab { font-size:40px; font-weight:700; margin-bottom:14px; }
+.bar .row { display:flex; align-items:center; gap:26px; margin-bottom:16px; }
+.bar .row em { font-style:normal; flex:0 0 110px; font-size:36px; color:#b9b6e6; font-weight:600; }
+.bar .row i { display:block; height:64px; border-radius:0 32px 32px 0; width:0; }
+.bar .row span { font-size:44px; font-weight:800; white-space:nowrap; }
+.st2 { position:absolute; left:90px; right:90px; }
+.st2 b { display:block; font-size:140px; font-weight:800; line-height:1; }
+.st2 span { display:block; font-size:48px; font-weight:700; margin-top:10px; }
+.pipe { position:absolute; left:90px; right:90px; top:400px; height:330px; }
+.q { position:absolute; left:90px; right:90px; display:flex; flex-direction:column; gap:26px; }
+.q span { font-size:44px; font-weight:700; line-height:1.2; padding-left:40px; border-left:10px solid #3488c1; }
+</style></head>
+<body>
+<div class="bars"><i style="background:#fc8b3f;height:200px"></i><i style="background:#3488c1;height:150px"></i><i style="background:#fc8b3f;height:95px"></i></div>
+
+<div class="scene" id="s1">
+  <div class="k" id="s1k">Porto Alegre · 12/12/2026</div>
+  <div class="big" id="s1a" style="top:420px">130 ônibus novos.</div>
+  <div class="big o" id="s1b" style="top:700px">O que muda no escapamento?</div>
+</div>
+
+<div class="scene" id="s2">
+  <div class="k">Apresentados em 12/12</div>
+  <div class="st2" id="s2a" style="top:380px"><b>125</b><span>a diesel, padrão Euro 6</span></div>
+  <div class="st2" id="s2b" style="top:620px"><b class="o">5</b><span>elétricos, operação a partir de janeiro</span></div>
+  <div class="st2" id="s2c" style="top:860px"><b>668</b><span>ônibus novos desde 2022</span></div>
+  <div class="txt" id="s2t" style="top:1110px;font-size:42px">Prefeitura: cerca de <b style="color:#fff">64% da frota renovada</b> e todos os novos com ar-condicionado e acessibilidade.</div>
+  <div class="txt" id="s2v" style="top:1360px;font-size:38px;color:#b9b6e6">108 + 137 + 189 + 104 + 130 (2022 a 2026), programa Mais Transporte</div>
+</div>
+
+<div class="scene" id="s3">
+  <div class="k">Euro 6 = Proconve P8</div>
+  <div class="mid" id="s3a" style="top:380px">De onde vem o<br><span class="o">“até 80%”</span>?</div>
+  <div class="bar" id="s3n" style="top:640px">
+    <div class="lab">Óxidos de nitrogênio (NOx), g/kWh</div>
+    <div class="row"><em>P7</em><i id="s3n1" style="background:#8f8bd6"></i><span>2,0</span></div>
+    <div class="row"><em>P8</em><i id="s3n2" style="background:#fc8b3f"></i><span class="o">0,4 · −80%</span></div>
+  </div>
+  <div class="bar" id="s3p" style="top:930px">
+    <div class="lab">Material particulado (fuligem), g/kWh</div>
+    <div class="row"><em>P7</em><i id="s3p1" style="background:#8f8bd6"></i><span>0,02</span></div>
+    <div class="row"><em>P8</em><i id="s3p2" style="background:#6fb3e3"></i><span class="b">0,01 · −50%</span></div>
+  </div>
+  <div class="txt" id="s3t" style="top:1240px;font-size:40px">Limites de homologação do motor. Exigidos de todo ônibus e caminhão novo vendido no Brasil desde <b style="color:#fff">01/01/2023</b>.<br><span style="font-size:34px;color:#b9b6e6">Ensaio em regime estacionário (ESC no P7, WHSC no P8)</span></div>
+</div>
+
+<div class="scene" id="s4">
+  <div class="k">Como funciona</div>
+  <svg class="pipe" id="s4p" viewBox="0 0 900 330">
+    <rect x="0" y="120" width="900" height="44" rx="22" fill="rgba(255,255,255,.18)"/>
+    <g id="s4dots"></g>
+    <rect x="0" y="70" width="150" height="144" rx="22" fill="#ffffff"/>
+    <text x="75" y="152" text-anchor="middle" font-size="34" font-weight="800" fill="#2c2793">MOTOR</text>
+    <rect x="200" y="80" width="140" height="124" rx="22" fill="#3488c1"/>
+    <text x="270" y="152" text-anchor="middle" font-size="36" font-weight="800" fill="#fff">DOC</text>
+    <rect x="390" y="80" width="140" height="124" rx="22" fill="#6fb3e3"/>
+    <text x="460" y="152" text-anchor="middle" font-size="36" font-weight="800" fill="#2c2793">DPF</text>
+    <path d="M600 44 L600 78" stroke="#fc8b3f" stroke-width="10" stroke-linecap="round"/>
+    <path d="M582 62 L600 84 L618 62" stroke="#fc8b3f" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="600" y="30" text-anchor="middle" font-size="26" font-weight="700" fill="#fc8b3f">ARLA 32</text>
+    <rect x="650" y="80" width="140" height="124" rx="22" fill="#fc8b3f"/>
+    <text x="720" y="152" text-anchor="middle" font-size="36" font-weight="800" fill="#2c2793">SCR</text>
+    <text x="845" y="262" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">N₂ + H₂O</text>
+  </svg>
+  <div class="step" id="s4a" style="top:770px"><b>1</b><div><h4>DOC · catalisador de oxidação</h4><p>Oxida CO e hidrocarbonetos.</p></div></div>
+  <div class="step" id="s4b" style="top:1040px"><b>2</b><div><h4>DPF · filtro de partículas</h4><p>Retém a fuligem, que é queimada de tempos em tempos (regeneração).</p></div></div>
+  <div class="step" id="s4c" style="top:1275px"><b>3</b><div><h4>SCR + ARLA 32 (ureia)</h4><p>O NOx reage no catalisador e sai como nitrogênio e água. Sensores de NOx vigiam o resultado.</p></div></div>
+</div>
+
+<div class="scene" id="s5">
+  <div class="k">Lição de engenharia</div>
+  <div class="mid" id="s5a" style="top:380px">Limite de ensaio <span class="o">não é garantia na rua</span></div>
+  <div class="q" id="s5q" style="top:620px"><span>Tem ARLA 32 no tanque e sensor funcionando?</span><span>O anda-e-para aquece o escape o bastante para o SCR e o filtro?</span><span>Alguém mede a frota em operação?</span></div>
+  <div class="txt" id="s5c" style="top:1100px;font-size:42px;color:#fff">No CETMob, isso é conteúdo de<br><b class="o">Transporte Público de Passageiros</b>,<br><b class="o">Mobilidade Urbana e Sustentável</b> e<br><b class="o">Infraestrutura e Operação de Transportes</b>.</div>
+</div>
+
+<div class="scene" id="s6">
+  <img id="s6logo" src="../assets/CETMob-logo-extenso-horizontal-BRANCO.svg" style="position:absolute;left:90px;top:620px;width:900px">
+  <div class="mid" id="s6h" style="top:1010px;font-size:60px">@ufpel_uergs.cetmob</div>
+  <div class="txt" id="s6t" style="top:1110px;font-size:40px">Mobilidade urbana, toda semana · Fontes na legenda</div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);
+function show(el, t, t0, dur = .45, dy = 50) {
+  const p = eo((t - t0) / dur);
+  el.style.opacity = p;
+  el.style.transform = `translateY(${(1 - p) * dy}px)`;
+}
+function grow(el, t, t0, w, dur = .8) { el.style.width = (eo((t - t0) / dur) * w) + 'px'; }
+function sceneFade(D, t) { document.querySelector('.scene.on').style.opacity = cl((D - t) / .3); }
+// partículas no tubo: muitas antes do DPF, poucas depois; laranja (NOx) some depois do SCR
+const dots = $('s4dots');
+for (let i = 0; i < 24; i++) {
+  const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+  c.setAttribute('r', 9); c.dataset.i = i; dots.appendChild(c);
+}
+function flow(t) {
+  [...dots.children].forEach(c => {
+    const i = +c.dataset.i;
+    const x = 150 + ((i * 37.5 + t * 170) % 750);
+    const y = 142 + ((i % 3) - 1) * 12;
+    const soot = i % 2 === 0, nox = i % 2 === 1;
+    const inBox = (x>190&&x<350)||(x>380&&x<540)||(x>640&&x<800);
+    let vis = inBox ? 0 : 1, fill = soot ? '#1b1849' : '#fc8b3f';
+    if (soot && x > 460) vis = 0;          // fuligem retida no DPF
+    if (nox && x > 720) fill = '#ffffff';  // NOx vira N2 + H2O no SCR
+    c.setAttribute('cx', x); c.setAttribute('cy', y);
+    c.setAttribute('fill', fill); c.setAttribute('opacity', vis);
+  });
+}
+const S = {
+  s1: { D: 4.2, f(t) { show($('s1k'), t, .1); show($('s1a'), t, .35); show($('s1b'), t, 1.5); } },
+  s2: { D: 5.8, f(t) { ['s2a','s2b','s2c'].forEach((id, i) => show($(id), t, .15 + i * .7, .4, 30)); show($('s2t'), t, 2.4); show($('s2v'), t, 3.3); } },
+  s3: { D: 6.2, f(t) {
+      show($('s3a'), t, .1); show($('s3n'), t, .7, .4, 20); show($('s3p'), t, 1.9, .4, 20);
+      grow($('s3n1'), t, .9, 560); grow($('s3n2'), t, 1.3, 112);
+      grow($('s3p1'), t, 2.1, 560); grow($('s3p2'), t, 2.5, 280);
+      show($('s3t'), t, 3.4);
+    } },
+  s4: { D: 6.8, f(t) {
+      show($('s4p'), t, .1, .5, 30); flow(t);
+      show($('s4a'), t, 1.0); show($('s4b'), t, 2.3); show($('s4c'), t, 3.6);
+    } },
+  s5: { D: 6.2, f(t) {
+      show($('s5a'), t, .15);
+      [...$('s5q').children].forEach((c, i) => show(c, t, .9 + i * .6, .4, 30));
+      show($('s5c'), t, 3.0);
+    } },
+  s6: { D: 3.0, f(t) { show($('s6logo'), t, .1); show($('s6h'), t, .6); show($('s6t'), t, 1.0); } },
+};
+window.render = (id, t) => {
+  document.querySelectorAll('.scene').forEach(s => s.classList.toggle('on', s.id === id));
+  S[id].f(t);
+  if (id !== 's6') sceneFade(S[id].D, t); else document.querySelector('.scene.on').style.opacity = 1;
+};
+window.SCENES = Object.fromEntries(Object.entries(S).map(([k, v]) => [k, v.D]));
+</script>
+</body></html>

@@ -1,0 +1,13 @@
+130 ônibus novos em Porto Alegre. O que muda no escapamento? 🚌🔬
+
+No sábado (12/12), a Prefeitura apresentou 130 ônibus novos para o transporte coletivo: 125 a diesel, no padrão Euro 6, e 5 elétricos, que entram em operação a partir de janeiro. Pelo programa Mais Transporte já são 668 ônibus novos desde 2022 (108 + 137 + 189 + 104 + 130), e a Prefeitura fala em cerca de 64% da frota renovada. Todos os novos têm ar-condicionado e recursos de acessibilidade.
+
+De onde vem o "até 80% menos poluentes"? O Euro 6 no Brasil é a fase P8 do Proconve, exigida de todo ônibus e caminhão novo vendido desde 01/01/2023. No ensaio de homologação do motor, o limite de óxidos de nitrogênio (NOx) cai de 2,0 para 0,4 g/kWh (−80%) e o de material particulado, de 0,02 para 0,01 g/kWh (−50%). Para chegar lá, o escapamento vira uma pequena planta química: catalisador de oxidação (DOC), filtro de partículas (DPF), que retém a fuligem e a queima de tempos em tempos, e o catalisador SCR, onde o NOx reage com a ureia do ARLA 32 e sai como nitrogênio e água, com sensores de NOx monitorando o resultado.
+
+Lição de engenharia: limite de ensaio não é garantia na rua. O resultado depende de ARLA 32 no tanque, sensores e filtro em dia e de escape quente o bastante no anda-e-para urbano, e só a medição da frota em operação confirma o ganho. No CETMob, isso é conteúdo de Transporte Público de Passageiros, Mobilidade Urbana e Sustentável e Infraestrutura e Operação de Transportes.
+
+💬 Você já pegou um dos ônibus novos? Notou diferença?
+
+Fontes: Prefeitura de Porto Alegre (12/12/2026); Diário do Transporte (12/12/2026); Rádio Pampa (13/12/2026); Via Trolebus (14/12/2026); Resolução Conama 490/2018 (Proconve P8), via Diário do Transporte (21/11/2018) e DieselNet; ICCT, estudo sobre a fase P-8.
+
+#MobilidadeUrbana #PortoAlegre #TransportePúblico #Ônibus #Euro6 #Proconve #QualidadeDoAr #EngenhariaDeTransporte #CETMob #UFPel #UERGS
