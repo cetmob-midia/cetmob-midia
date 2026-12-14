@@ -9,5 +9,6 @@
 | post02 | 2026-12-03 | Carrossel | Tecnologia: robotáxi sem motorista da Motional na Uber em Las Vegas (IONIQ 5, nível SAE 4, 30+ sensores) | Internacional | 18113222159461473 |
 | post03 | 2026-12-07 | Carrossel | E-Bus POA: consulta de preços de 100 ônibus elétricos e recarga (240/320 kW, R$ 447,7 mi Fundo Clima/BNDES); conta de energia com 1,29 kWh/km da frota atual | Local | 18138048166827145 |
 | reel04 | 2026-12-10 | Reel | Tecnologia: táxi aéreo elétrico Archer Midnight em voos de teste pilotados em Los Angeles (eVTOL, 12 rotores, 4 passageiros; vertiportos para LA28) | Internacional | 17947550982389503 |
+| reel05 | 2026-12-14 | Reel | 130 ônibus novos em Porto Alegre (12/12: 125 diesel Euro 6 + 5 elétricos; 668 desde 2022); Euro 6 = Proconve P8 (NOx 2,0→0,4 g/kWh) e pós-tratamento DOC/DPF/SCR+ARLA 32 | Local | 17963267970015619 |
 
 Linhas marcadas como **EXTRA** são publicações avulsas e não contam para a regra de duplicidade semanal das tarefas agendadas.
