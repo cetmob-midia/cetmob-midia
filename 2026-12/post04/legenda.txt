@@ -1,0 +1,13 @@
+Quem vai na frente do metrô não precisa ser maquinista? 🚇🤖
+
+Em 08/12, a Tokyo Metro mostrou à imprensa os testes de operação automática "GoA2.5" na Linha Marunouchi, em Tóquio (Japão). Hoje a linha opera em GoA2: o trem acelera e freia sozinho, mas um maquinista vai na cabine. No GoA2.5, quem ocupa a cabine é um agente sem habilitação de maquinista, que libera a partida com dois botões, com o controlador travado, e cuida de emergências e da evacuação. Os testes acontecem de madrugada, sem passageiros, com 1 trem adaptado. A meta é começar a operação com passageiros em parte da linha no 2º semestre do ano fiscal japonês de 2027, que termina em março de 2028.
+
+Como funciona: desde 07/12/2024, a linha usa CBTC, um controle de trens por rádio. Trem e via trocam dados continuamente, e a distância segura é calculada até o trem da frente, e não por blocos fixos de via. Sobre isso, o ATO conduz o trem e o faz parar na posição certa. O desafio está nos imprevistos que antes exigiam maquinista. No teste, o trem recuou sozinho depois de passar do ponto de parada, seguiu com a bateria de emergência numa falta de energia simulada e passou direto por uma estação com incêndio simulado. A Tokyo Metro justifica a mudança com a queda da natalidade e o envelhecimento da população: o treinamento do agente é mais curto que a formação de maquinista.
+
+Lição de engenharia: automatizar é fácil na operação normal; o difícil é o modo degradado. No CETMob, isso aparece em Introdução ao Controle e Automação, Sistemas Inteligentes de Transporte, Infraestrutura e Operação de Transportes e Transporte Público de Passageiros.
+
+💬 Na sua opinião, qual imprevisto é o mais difícil de automatizar num metrô?
+
+Fontes: NHK (08/12/2026); Tetsudo.com (12/12/2026); Tokyo Metro, comunicado (24/03/2023); Mitsubishi Electric, comunicado (18/06/2025); Railway Gazette International.
+
+#MobilidadeUrbana #Metrô #AutomaçãoFerroviária #CBTC #TransportePúblico #SistemasInteligentesDeTransporte #Tóquio #EngenhariaDeTransporte #CETMob #UFPel #UERGS

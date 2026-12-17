@@ -1,0 +1,5 @@
+slide01: Capa azul-marinho com a pergunta "Quem vai na frente do metrô não precisa ser maquinista?", ilustração da frente de um trem de metrô com ondas de rádio e os destaques: teste em 08/12, nível GoA2.5, meta 2027/28.
+slide02: Escada dos graus de automação ferroviária, de GoA1 a GoA4, com GoA2 marcado como o nível atual da Linha Marunouchi e GoA2.5 destacado como a meta; nota sobre a norma IEC 62267.
+slide03: Três etapas de como o sistema funciona: CBTC, controle por rádio desde 07/12/2024; ATO, condução automática; agente na cabine que libera a partida com dois botões. Nota sobre o motivo: queda da natalidade e envelhecimento da população.
+slide04: Olhar de engenharia com três imprevistos testados: passar do ponto de parada, falta de energia e incêndio numa estação, e as disciplinas do CETMob relacionadas.
+slide05: Linha do tempo de 24/03/2023 até a meta de março de 2028, pergunta para comentários e fontes.
