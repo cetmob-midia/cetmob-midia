@@ -11,5 +11,6 @@
 | reel04 | 2026-12-10 | Reel | Tecnologia: táxi aéreo elétrico Archer Midnight em voos de teste pilotados em Los Angeles (eVTOL, 12 rotores, 4 passageiros; vertiportos para LA28) | Internacional | 17947550982389503 |
 | reel05 | 2026-12-14 | Reel | 130 ônibus novos em Porto Alegre (12/12: 125 diesel Euro 6 + 5 elétricos; 668 desde 2022); Euro 6 = Proconve P8 (NOx 2,0→0,4 g/kWh) e pós-tratamento DOC/DPF/SCR+ARLA 32 | Local | 17963267970015619 |
 | post04 | 2026-12-17 | Carrossel | Tecnologia: operação automática GoA2.5 na Linha Marunouchi do metrô de Tóquio (agente sem habilitação de maquinista na cabine, CBTC desde 07/12/2024, testes de imprevistos; demo 08/12, meta até mar/2028) | Internacional | 18026369123728028 |
+| post05 | 2026-12-21 | Carrossel | Nova concessão dos ônibus municipais de Alvorada (homologada 16/12; Expresso Charqueadas substitui a Soul; 15 anos; idade média 16→teto 6 anos; 0 km, GPS, Pix); matemática da idade média (≈ metade da vida útil; ~8/100 por ano; frota toda nova exige 15/100 no 7º ano) | Local | 18423155572082338 |
 
 Linhas marcadas como **EXTRA** são publicações avulsas e não contam para a regra de duplicidade semanal das tarefas agendadas.
