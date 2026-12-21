@@ -1,0 +1,13 @@
+Como baixar a idade da frota de ônibus de 16 para 6 anos? 🚌📉
+
+Alvorada (RMPA) homologou em 16/12 a licitação do transporte coletivo municipal. A Expresso Charqueadas assume no lugar da Soul, que opera na cidade desde 1951: é a primeira troca de operadora desde a emancipação do município, há 61 anos. A concessão vale por 15 anos e começa com frota 0 km, com ar-condicionado e plataforma elevatória, monitoramento em tempo real por GPS e pagamento via Pix previsto. A idade média da frota, hoje de cerca de 16 anos, não poderá passar de 6 durante todo o contrato. A concessão cobre só as linhas municipais; as intermunicipais seguem com o Estado. A data de início da operação ainda não foi divulgada.
+
+Olhar de engenharia: numa frota renovada em ritmo constante, as idades se espalham por igual entre zero e a vida útil, e a idade média fica perto da metade dela. Teto de 6 anos significa ônibus rodando até cerca de 12 anos e reposição de uns 8 a cada 100 por ano. O risco está no começo: se a frota inteira entra nova, todos os ônibus envelhecem juntos. A média bate 6 no 6º ano e, no 7º, seria preciso trocar 15 de cada 100 de uma vez para não estourar o teto (85 × 7 ÷ 100 = 5,95). A saída é escalonar as compras desde o primeiro ano. A conta é ilustrativa: o tamanho da frota de Alvorada não foi divulgado.
+
+Lição de engenharia: uma regra de contrato vira um plano de investimento ano a ano. No CETMob, isso aparece em Transporte Público de Passageiros, Planejamento de Transportes e Sistemas Inteligentes de Transporte.
+
+💬 Que regra de renovação de frota você colocaria num contrato de ônibus?
+
+Fontes: Diário do Transporte (22/08/2026 e 20/12/2026); Jornal do Comércio (24/08/2026 e 17/12/2026); Governo do RS (09/04/2026).
+
+#MobilidadeUrbana #TransportePúblico #Ônibus #Alvorada #RMPA #PlanejamentoDeTransportes #ConcessãoDeTransporte #EngenhariaDeTransporte #CETMob #UFPel #UERGS

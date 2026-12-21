@@ -1,0 +1,5 @@
+slide01: Capa azul-marinho com a pergunta "Como baixar a idade da frota de 16 para 6 anos?", ilustração de um ônibus, o número 16 riscado e uma seta para 6 anos de idade média, e os destaques: homologação em 16/12, concessão de 15 anos, teto de 6 anos.
+slide02: Quatro cartões sobre a nova concessão de Alvorada: idade média de 16 para teto de 6 anos, prazo de 15 anos, frota inicial 0 km com ar-condicionado e plataforma elevatória, GPS e Pix previstos. Nota: sai a Soul, entra a Expresso Charqueadas; início da operação sem data oficial.
+slide03: Gráfico de barras iguais com idades de 0 a 11 anos e a linha da média em cerca de 6 anos, e três etapas: compras todo ano, média igual à metade da vida útil, reposição de cerca de 8 ônibus a cada 100 por ano.
+slide04: Gráfico da idade média de uma frota toda nova subindo de 0 a 6 anos até o teto; no ano 7, a média iria a 7 sem trocas e fica em 5,95 com 15 trocas a cada 100 ônibus. Recomendação de escalonar as compras e disciplinas do CETMob relacionadas.
+slide05: Linha do tempo de 1951 até a homologação em 16/12/2026 e o início da operação sem data oficial, pergunta para comentários e fontes.
