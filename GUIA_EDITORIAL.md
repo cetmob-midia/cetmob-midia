@@ -13,6 +13,10 @@ Para saber a semana, use `date +%V` no fuso America/Sao_Paulo. Exemplo: a semana
 
 **Nenhuma publicação acontece sem o "aprovado" explícito do coordenador (Fábio).**
 
+## Rodízio de inovação (obrigatório enquanto houver item pendente)
+
+Antes de produzir, leia o `INOVACAO.md`. O post leva a primeira inovação pendente que combina com o formato dele, seguindo as especificações daquele arquivo. Depois da publicação, marque a inovação como feita no `INOVACAO.md`, no mesmo push do `LOG.md`.
+
 ## Escolha da pauta
 
 - Fato **recente**, dos últimos 7 a 10 dias de preferência, ou um marco iminente: licitação, inauguração, resultado divulgado.

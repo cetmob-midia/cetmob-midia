@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- Modelo de SLIDE ANIMADO de carrossel (inovação 1 do rodízio, ver INOVACAO.md).
+     1080x1350. A animação é a função render(t), t em segundos; o último estado deve ficar parado pelo menos 1,5 s.
+     O fundo é trocado pelo tema da quinzena na gravação (grava_slide.py). Exemplo com os dados do post05 (Alvorada). --><html><head><meta charset="utf-8"><style>
+@font-face { font-family: R; src: url('file:///usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf'); font-weight: 100 900; }
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#2c2793;font-family:R,sans-serif;color:#fff}
+.bars{position:absolute;top:0;right:88px;display:flex;gap:14px;align-items:flex-start}
+.bars i{display:block;width:22px;border-radius:0 0 6px 6px}
+.k{position:absolute;left:88px;top:96px;font-size:30px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#fc8b3f}
+h1{position:absolute;left:88px;right:140px;top:150px;font-size:88px;line-height:1.03;font-weight:800;letter-spacing:-1.5px}
+.row{position:absolute;left:88px;right:88px;display:flex;align-items:center;gap:30px}
+.row .lab{width:250px;font-size:34px;font-weight:700;color:#dcdaf3;line-height:1.15}
+.row .bar{height:84px;border-radius:14px;display:flex;align-items:center;justify-content:flex-end;padding-right:24px;font-size:52px;font-weight:800}
+.ax{position:absolute;left:368px;right:88px;top:1010px;height:4px;background:rgba(255,255,255,.18)}
+.big{position:absolute;left:88px;top:1060px;font-size:40px;line-height:1.3;color:#dcdaf3;right:88px}
+.big b{color:#fff}
+.foot{position:absolute;left:88px;bottom:60px;display:flex;align-items:center;justify-content:space-between;right:88px;font-size:26px;color:#b9b6e6}
+.foot img{height:54px}
+</style></head><body>
+<div class="bars"><i style="background:#fc8b3f;height:150px"></i><i style="background:#3488c1;height:112px"></i><i style="background:#fc8b3f;height:72px"></i></div>
+<div class="k" id="k">Mobilidade na RMPA · Alvorada</div>
+<h1 id="h">Ônibus com idade média de 16 anos vão dar lugar a uma frota de até 6</h1>
+<div class="row" id="r1" style="top:640px"><div class="lab">Frota atual</div><div class="bar" id="b1" style="background:#fc8b3f;color:#1b1849"><span id="n1">0</span></div></div>
+<div class="row" id="r2" style="top:800px"><div class="lab">Teto na nova concessão</div><div class="bar" id="b2" style="background:#3488c1"><span id="n2">0</span></div></div>
+<div class="ax" id="ax"></div>
+<div class="big" id="t">Idade média da frota, em anos. Como uma frota "envelhece" — e quanto precisa ser trocado por ano? <b>Arraste →</b></div>
+<div class="foot"><img src="../assets/CETMob-logo-reduzido-horizontal-BRANCO.svg"><span>02 / 05</span></div>
+<script>
+const MAXW=560, PX=MAXW/16;
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+const $=id=>document.getElementById(id);
+function render(t){
+  const a=ease(t/0.6); $('k').style.opacity=a; $('k').style.transform=`translateY(${(1-a)*20}px)`;
+  const b=ease((t-0.3)/0.8); $('h').style.opacity=b; $('h').style.transform=`translateY(${(1-b)*40}px)`;
+  const c=ease((t-1.2)/1.4); $('b1').style.width=Math.max(c*16*PX,90)+'px'; $('n1').textContent=Math.round(c*16); $('r1').style.opacity=Math.min(1,(t-1.1)/0.3);
+  const d=ease((t-2.4)/1.2); $('b2').style.width=Math.max(d*6*PX,90)+'px'; $('n2').textContent=Math.round(d*6); $('r2').style.opacity=Math.min(1,(t-2.3)/0.3);
+  $('ax').style.opacity=Math.min(1,Math.max(0,(t-1.1)/0.3));
+  const e=ease((t-3.8)/0.7); $('t').style.opacity=e;
+}
+render(0);
+</script></body></html>
