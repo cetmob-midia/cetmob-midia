@@ -1,8 +1,12 @@
 """Renderiza o Reel: um MP4 por cena (30 fps, 1080x1920), concat -c copy, trilha silenciosa."""
-import asyncio, pathlib, subprocess, os
+import asyncio, pathlib, subprocess, os, sys
 from playwright.async_api import async_playwright
 
 D = pathlib.Path(__file__).parent
+sys.path.insert(0, str(D.parent))
+from paleta import tema, css_reel  # fundo da quinzena: ver tools/paleta.py
+T = tema()
+print(f"Tema da quinzena: {T['id']} – {T['nome']}", flush=True)
 FPS = 30
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS)]
 
@@ -11,6 +15,7 @@ async def main():
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--allow-file-access-from-files"])
         pg = await b.new_page(viewport={"width": 1080, "height": 1920})
         await pg.goto((D / "exemplo_reel01.html").as_uri())
+        await pg.add_style_tag(content=css_reel(T))
         await pg.wait_for_timeout(600)
         scenes = await pg.evaluate("SCENES")
         files = []

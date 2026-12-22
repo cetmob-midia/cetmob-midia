@@ -32,6 +32,12 @@ Para saber a semana, use `date +%V` no fuso America/Sao_Paulo. Exemplo: a semana
 ## Identidade visual
 
 - Cores: azul-marinho `#2c2793` (fundo escuro), azul `#3488c1`, laranja `#fc8b3f` (destaques), papel `#f6f5fb` (fundo claro), texto `#1b1849`.
+- **Rotação quinzenal do fundo (pedido do Fábio, 22/12/2026):** a cada quinzena (dias 1–15 e 16–fim do mês) o fundo muda, num ciclo de 4 temas, sempre com a paleta acima. Só mudam os fundos dos slides escuros e claros (e o fundo do Reel); títulos, destaques, barras da marca e logos não mudam.
+  - A · Marinho + Papel: escuro `#2c2793`, claro `#f6f5fb`
+  - B · Noite + Névoa azul: escuro `#1b1849`, claro `#edf4fa` (azul a ~9%)
+  - C · Marinho-azul + Areia: escuro em degradê do marinho para o azul embaixo, claro `#fff4ec` (laranja a ~9%)
+  - D · Noite + Papel: escuro `#1b1849`, claro `#f6f5fb`
+  - Âncora: 16–31/12/2026 = A; 01–15/01/2027 = B; e assim por diante. O tema é calculado por `tools/paleta.py` (rode `python3 tools/paleta.py` para ver o tema do dia e o calendário). Os modelos de carrossel e o `render.py` do Reel já aplicam o tema sozinhos: num script novo, use `T['escuro']` e `T['claro']` nos fundos e **não** escreva as cores de fundo fixas. Na mensagem de aprovação, diga qual tema foi usado.
 - Fonte: Roboto (`/usr/share/fonts/truetype/google-fonts/ofl/roboto/`).
 - Logos em `tools/assets/`: versão BRANCO em fundo escuro, COLORIDO em fundo claro.
 - Assinatura: as 3 barras verticais da marca no canto superior direito.

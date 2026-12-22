@@ -10,6 +10,11 @@ OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "saida"
 OUT.mkdir(exist_ok=True)
 
 NAVY, BLUE, ORANGE, INK, PAPER = "#2c2793", "#3488c1", "#fc8b3f", "#1b1849", "#f6f5fb"
+# Fundo da quinzena (rotação de 15 em 15 dias, só cores da paleta): ver tools/paleta.py
+sys.path.insert(0, str(ROOT.parent))
+from paleta import tema
+T = tema()  # para outra data: tema("AAAA-MM-DD")
+print(f"Tema da quinzena: {T['id']} – {T['nome']}")
 TOTAL = 5
 
 CSS = f"""
@@ -17,8 +22,8 @@ CSS = f"""
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
 html, body {{ width: 1080px; height: 1350px; overflow: hidden; }}
 body {{ font-family: R, sans-serif; position: relative; }}
-.dark {{ background: {NAVY}; color: #fff; }}
-.light {{ background: {PAPER}; color: {INK}; }}
+.dark {{ background: {T['escuro']}; color: #fff; }}
+.light {{ background: {T['claro']}; color: {INK}; }}
 .pad {{ position: absolute; inset: 0; padding: 96px 88px 150px; display: flex; flex-direction: column; }}
 /* faixas da marca no canto */
 .bars {{ position: absolute; top: 0; right: 88px; display: flex; gap: 14px; align-items: flex-start; }}
