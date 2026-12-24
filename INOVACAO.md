@@ -9,7 +9,7 @@ Pedido do Fábio em 22/12/2026. Cada post novo (carrossel ou Reel, local ou inte
 | Ordem | Inovação | Formatos | Previsão | Status |
 |---|---|---|---|---|
 | 1 | Slide animado no carrossel | Carrossel | 31/12 (carrossel internacional) | pendente |
-| 2 | Reel com mais ritmo | Reel | 24/12 (Reel internacional) | pendente |
+| 2 | Reel com mais ritmo | Reel | 24/12 (Reel internacional) | feita: reel06, 24/12/2026 |
 | 3 | Story de divulgação do post | Carrossel ou Reel | 28/12 (Reel local) | pendente |
 | 5 | Quiz no final | Carrossel ou Reel | 04/01 (Reel local) | pendente |
 
