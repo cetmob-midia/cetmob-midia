@@ -1,0 +1,15 @@
+44.000 passageiros por hora em cada sentido, e nenhum condutor a bordo. 🚇🤖
+
+Em 19/12, Istambul (Turquia) abriu a linha M12 do metrô, no lado asiático da cidade: 13 km entre Göztepe (60. Yıl Parkı) e Ümraniye (Kazım Karabekir), com 9 das 11 estações já em operação e 21 min de ponta a ponta. A linha foi projetada para levar até 44.000 passageiros por hora em cada sentido e se conecta ao Marmaray e às linhas M4 e M5. Atakent e SBÜ Hastanesi devem abrir no 1º semestre de 2027.
+
+Como funciona: a M12 opera no grau de automação GoA4, o topo da escala, sem ninguém da operação a bordo (em 17/12 mostramos o GoA2.5 de Tóquio, que ainda leva um agente na cabine). A sinalização é CBTC, da Alstom: cada trem informa sua posição e velocidade por rádio, sem parar; a central calcula até onde ele pode ir (a "autoridade de movimento"); e o computador de bordo acelera e freia dentro desse limite. Com o bloco móvel, a distância entre trens acompanha o trem da frente (distância de frenagem + margem), em vez de esperar trechos fixos inteiros livres. A frota tem 10 trens de 4 carros da Hyundai Rotem, montados em Adapazarı, e o sistema é interoperável com o da linha M8.
+
+Estágio: operação comercial com passageiros, com viagem gratuita até 02/01.
+
+Lição de engenharia: capacidade = trens por hora × pessoas por trem. Para 44.000/h, um trem a cada 120 s precisaria levar cerca de 1.467 pessoas; a cada 90 s, 1.100 (intervalos hipotéticos, só para a conta: o intervalo da M12 não foi divulgado). Encurtar o intervalo com segurança é o que o CBTC entrega. No CETMob, isso aparece em Sistemas Inteligentes de Transporte, Introdução ao Controle e Automação, Transporte Público de Passageiros e Infraestrutura e Operação de Transportes.
+
+💬 Você andaria num metrô sem condutor? Conta pra gente.
+
+Fontes: Railway Gazette International (22/12/2026); Milli Gazete (20/12/2026); Haberler.com, com informações da Prefeitura Metropolitana de Istambul (İBB); Alstom, comunicado de 22/02/2022 (contrato de sinalização da linha).
+
+#MobilidadeUrbana #Metrô #MetrôSemCondutor #AutomaçãoFerroviária #CBTC #Istambul #TransportePúblico #TecnologiaNoTransporte #EngenhariaDeTransporte #CETMob #UFPel #UERGS

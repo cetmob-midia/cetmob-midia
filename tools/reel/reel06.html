@@ -1,0 +1,299 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: R; src: url('file:///usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf'); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #2c2793; }
+body { font-family: R, sans-serif; color: #fff; position: relative; }
+.bars { position: absolute; top: 0; right: 96px; display: flex; gap: 18px; align-items: flex-start; z-index: 5; }
+.bars i { display: block; width: 28px; border-radius: 0 0 8px 8px; }
+.scene { position: absolute; inset: 0; display: none; }
+.scene.on { display: block; }
+.k { position: absolute; left: 90px; top: 300px; font-size: 38px; font-weight: 700; letter-spacing: 4px; color: #fc8b3f; text-transform: uppercase; }
+.big { position: absolute; left: 90px; right: 90px; font-size: 118px; font-weight: 800; line-height: 1.02; letter-spacing: -2px; }
+.mid { position: absolute; left: 90px; right: 90px; font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -1px; }
+.txt { position: absolute; left: 90px; right: 110px; font-size: 48px; line-height: 1.32; color: #dcdaf3; }
+.o { color: #fc8b3f; }
+.b { color: #6fb3e3; }
+.chip { position: absolute; left: 90px; border: 5px solid #fc8b3f; border-radius: 26px; padding: 26px 36px; font-size: 44px; line-height: 1.3; }
+.st i { background: #2c2793; }
+.huge { position: absolute; left: 90px; font-size: 250px; font-weight: 800; line-height: 1; letter-spacing: -6px; color: #fc8b3f; font-variant-numeric: tabular-nums; }
+.stats { position: absolute; left: 90px; right: 90px; display: flex; gap: 30px; }
+.stats div { flex: 1; border-top: 8px solid #3488c1; padding-top: 22px; }
+.stats b { display: block; font-size: 96px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.stats span { display: block; font-size: 36px; font-weight: 600; color: #dcdaf3; margin-top: 12px; line-height: 1.25; }
+/* escada GoA */
+.goa { position: absolute; left: 90px; right: 90px; top: 400px; height: 760px; }
+.goa .g { position: absolute; left: 0; right: 0; height: 128px; display: flex; align-items: center; gap: 30px; }
+.goa .g b { flex: 0 0 auto; height: 112px; border-radius: 0 56px 56px 0; background: rgba(255,255,255,.16); display: flex; align-items: center; padding-left: 28px; font-size: 52px; font-weight: 800; white-space: nowrap; }
+.goa .g span { font-size: 36px; font-weight: 600; line-height: 1.2; color: #dcdaf3; }
+.goa .g.hi b { background: #fc8b3f; color: #2c2793; }
+.goa .g.hi span { color: #fff; font-weight: 800; }
+.pin { position: absolute; font-size: 34px; font-weight: 700; color: #6fb3e3; white-space: nowrap; }
+/* passos */
+.step { position:absolute; left:90px; right:90px; display:flex; gap:34px; align-items:flex-start; }
+.step > b { flex:0 0 96px; height:96px; border-radius:50%; background:#fc8b3f; color:#2c2793; font-size:58px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+.step p { font-size:42px; line-height:1.28; color:#dcdaf3; padding-top: 10px; }
+.step p strong { color:#fff; }
+/* linhas de fatos */
+.fact { position:absolute; left:90px; right:90px; display:flex; align-items:baseline; gap:30px; }
+.fact b { font-size:130px; font-weight:800; line-height:1; flex:0 0 230px; text-align:right; font-variant-numeric: tabular-nums; }
+.fact span { font-size:46px; font-weight:700; line-height:1.2; }
+.fact span small { display:block; font-size:36px; font-weight:500; color:#b9b6e6; margin-top:8px; }
+/* barras da lição */
+.cap { position:absolute; left:90px; right:90px; }
+.cap .lab { font-size:40px; font-weight:700; margin-bottom:16px; }
+.cap .row { display:flex; align-items:center; gap:24px; }
+.cap .row i { display:block; height:84px; border-radius:0 42px 42px 0; width:0; }
+.cap .row span { font-size:46px; font-weight:800; white-space:nowrap; font-variant-numeric: tabular-nums; }
+.formula { position:absolute; left:90px; right:90px; border-left: 14px solid #fc8b3f; padding-left: 40px; font-size: 50px; font-weight: 800; line-height: 1.2; }
+.q { position:absolute; left:90px; right:90px; display:flex; flex-direction:column; gap:24px; }
+.q span { font-size:42px; font-weight:700; line-height:1.2; padding-left:40px; border-left:10px solid #fc8b3f; }
+</style></head>
+<body>
+<div class="bars"><i style="background:#fc8b3f;height:200px"></i><i style="background:#3488c1;height:150px"></i><i style="background:#fc8b3f;height:95px"></i></div>
+
+<!-- 1 · gancho -->
+<div class="scene" id="s1">
+  <div class="k" id="s1k">Tecnologia · Istambul (Turquia)</div>
+  <div class="huge" id="s1n" style="top:400px">44.000</div>
+  <div class="mid" id="s1a" style="top:680px;font-size:62px">passageiros por hora<br>em cada sentido</div>
+  <div class="big" id="s1b" style="top:900px">e <span class="o">nenhum condutor</span> a bordo</div>
+  <div class="chip" id="s1c" style="top:1280px">Metrô M12 · aberto em <b>19/12/2026</b></div>
+</div>
+
+<!-- 2 · o que abriu -->
+<div class="scene" id="s2">
+  <div class="k">O que abriu em 19/12</div>
+  <div class="mid" id="s2a" style="top:390px">Linha M12, no lado asiático de Istambul</div>
+  <svg id="s2svg" style="position:absolute;left:90px;top:620px" width="900" height="220" viewBox="0 0 900 220">
+    <line id="s2line" x1="40" y1="110" x2="860" y2="110" stroke="#3488c1" stroke-width="16" stroke-linecap="round"/>
+    <g id="s2dots"></g>
+  </svg>
+  <div class="txt" id="s2e1" style="top:850px;font-size:34px;left:90px;right:auto;color:#b9b6e6">Göztepe<br>(60. Yıl Parkı)</div>
+  <div class="txt" id="s2e2" style="top:850px;font-size:34px;left:auto;right:90px;text-align:right;color:#b9b6e6">Ümraniye<br>(Kazım Karabekir)</div>
+  <div class="stats" id="s2s" style="top:1000px">
+    <div><b id="s2n1">13</b><span>km</span></div>
+    <div><b id="s2n2">9</b><span>de 11 estações já abertas</span></div>
+    <div><b id="s2n3">21</b><span>min de ponta a ponta</span></div>
+  </div>
+  <div class="chip" id="s2c" style="top:1320px;font-size:40px">Operação comercial, com passageiros<br>(viagem grátis até 02/01)</div>
+</div>
+
+<!-- 3 · escala GoA -->
+<div class="scene" id="s3">
+  <div class="k">Grau de automação (GoA)</div>
+  <div class="goa" id="s3g">
+    <div class="g" style="top:0"><b style="width:200px">GoA0</b><span>condutor dirige à vista</span></div>
+    <div class="g" style="top:150px"><b style="width:280px">GoA1</b><span>condutor + proteção<br>automática (ATP)</span></div>
+    <div class="g" style="top:300px"><b style="width:360px">GoA2</b><span>trem parte e para sozinho,<br>condutor na cabine</span></div>
+    <div class="g" style="top:450px"><b style="width:440px">GoA3</b><span>sem condutor,<br>agente a bordo</span></div>
+    <div class="g hi" style="top:600px"><b style="width:520px">GoA4</b><span>ninguém da<br>operação a bordo</span></div>
+  </div>
+  <div class="pin" id="s3p1" style="top:1180px;left:90px">◆ Tóquio, Linha Marunouchi: GoA2.5 (post de 17/12)</div>
+  <div class="pin" id="s3p2" style="top:1250px;left:90px;color:#fc8b3f;font-size:44px;font-weight:800">◆ Istambul, M12: GoA4, o topo da escala</div>
+</div>
+
+<!-- 4 · CBTC -->
+<div class="scene" id="s4">
+  <div class="k">Como funciona: CBTC</div>
+  <svg id="s4svg" style="position:absolute;left:90px;top:380px" width="900" height="420" viewBox="0 0 900 420">
+    <rect x="300" y="10" width="300" height="110" rx="22" fill="none" stroke="#fff" stroke-width="7"/>
+    <text x="450" y="58" text-anchor="middle" font-family="R" font-size="34" font-weight="800" fill="#fff">CENTRAL</text>
+    <text x="450" y="98" text-anchor="middle" font-family="R" font-size="28" fill="#dcdaf3">controlador de zona</text>
+    <line x1="0" y1="360" x2="900" y2="360" stroke="#8f8bd6" stroke-width="10"/>
+    <g id="s4train"><rect x="0" y="286" width="300" height="64" rx="18" fill="#fc8b3f"/>
+      <rect x="20" y="300" width="50" height="26" rx="6" fill="#2c2793"/><rect x="90" y="300" width="50" height="26" rx="6" fill="#2c2793"/><rect x="160" y="300" width="50" height="26" rx="6" fill="#2c2793"/><rect x="230" y="300" width="50" height="26" rx="6" fill="#2c2793"/></g>
+    <g id="s4up"></g><g id="s4dn"></g>
+  </svg>
+  <div class="step" id="s4a" style="top:840px"><b>1</b><p><strong>O trem informa</strong> posição e velocidade, sem parar, por rádio.</p></div>
+  <div class="step" id="s4b" style="top:1040px"><b>2</b><p><strong>A central calcula</strong> até onde ele pode ir: a autoridade de movimento.</p></div>
+  <div class="step" id="s4c" style="top:1240px"><b>3</b><p><strong>O computador de bordo</strong> acelera e freia dentro desse limite.</p></div>
+</div>
+
+<!-- 5 · bloco fixo x móvel -->
+<div class="scene" id="s5">
+  <div class="k">Por que isso aumenta a capacidade</div>
+  <div class="txt" id="s5l1" style="top:400px;font-size:44px;color:#fff;font-weight:800">Bloco fixo (sinalização tradicional)</div>
+  <svg id="s5a" style="position:absolute;left:90px;top:470px" width="900" height="200" viewBox="0 0 900 200">
+    <rect id="s5occ" x="450" y="70" width="225" height="60" fill="#6fb3e3" opacity=".22"/><rect id="s5prot" x="225" y="70" width="225" height="60" fill="#fc8b3f" opacity=".16"/>
+    <line x1="0" y1="120" x2="900" y2="120" stroke="#8f8bd6" stroke-width="8"/>
+    <g stroke="#fff" stroke-width="5"><line x1="225" y1="80" x2="225" y2="160"/><line x1="450" y1="80" x2="450" y2="160"/><line x1="675" y1="80" x2="675" y2="160"/></g>
+    <g id="s5t1a"><rect x="0" y="80" width="150" height="34" rx="10" fill="#6fb3e3"/></g>
+    <g id="s5t1b"><rect x="0" y="80" width="150" height="34" rx="10" fill="#fc8b3f"/></g>
+    <g id="s5g1"><line id="s5g1l" x1="0" y1="180" x2="0" y2="180" stroke="#fff" stroke-width="5"/></g>
+  </svg>
+  <div class="txt" id="s5c1" style="top:690px;font-size:38px">Trecho ocupado + trecho de proteção: o trem de trás espera.</div>
+  <div class="txt" id="s5l2" style="top:860px;font-size:44px;color:#fff;font-weight:800">Bloco móvel (CBTC)</div>
+  <svg id="s5b" style="position:absolute;left:90px;top:930px" width="900" height="200" viewBox="0 0 900 200">
+    <line x1="0" y1="120" x2="900" y2="120" stroke="#8f8bd6" stroke-width="8"/>
+    <g id="s5t2a"><rect x="0" y="80" width="150" height="34" rx="10" fill="#6fb3e3"/></g>
+    <g id="s5t2b"><rect x="0" y="80" width="150" height="34" rx="10" fill="#fc8b3f"/></g>
+    <g id="s5g2"><line id="s5g2l" x1="0" y1="180" x2="0" y2="180" stroke="#fc8b3f" stroke-width="5"/></g>
+  </svg>
+  <div class="txt" id="s5c2" style="top:1150px;font-size:38px">A distância acompanha o trem da frente: <b style="color:#fff">frenagem + margem de segurança</b>.</div>
+  <div class="txt" id="s5c3" style="top:1360px;font-size:44px;color:#fc8b3f;font-weight:800">Mesma segurança, trens mais próximos.</div>
+</div>
+
+<!-- 6 · frota e integração -->
+<div class="scene" id="s6">
+  <div class="k">Trens e integração</div>
+  <div class="fact" id="s6a" style="top:420px"><b id="s6n">40</b><span>veículos: 10 trens de 4 carros<small>Hyundai Rotem, montados em Adapazarı (Turquia)</small></span></div>
+  <div class="fact" id="s6b" style="top:720px"><b class="o">M8</b><span>CBTC da Alstom, interoperável com a linha M8<small>Dudullu–Bostancı (lado asiático)</small></span></div>
+  <div class="fact" id="s6c" style="top:1020px"><b>3</b><span>conexões já abertas<small>Marmaray, M4 e M5</small></span></div>
+  <div class="txt" id="s6t" style="top:1320px;font-size:38px;color:#b9b6e6">Atakent e SBÜ Hastanesi: previstas para o 1º semestre de 2027</div>
+</div>
+
+<!-- 7 · lição: conta de capacidade -->
+<div class="scene" id="s7">
+  <div class="k">Lição de engenharia</div>
+  <div class="formula" id="s7f" style="top:390px">Capacidade = trens por hora<br>× pessoas por trem</div>
+  <div class="txt" id="s7q" style="top:600px;font-size:40px">Para levar <b style="color:#fff">44.000 por hora</b>, cada trem precisa de:</div>
+  <div class="cap" id="s7r1" style="top:730px"><div class="lab">Trem a cada 120 s = 30 por hora</div><div class="row"><i id="s7i1" style="background:#6fb3e3"></i><span id="s7v1">1.467 pessoas</span></div></div>
+  <div class="cap" id="s7r2" style="top:930px"><div class="lab">Trem a cada 90 s = 40 por hora</div><div class="row"><i id="s7i2" style="background:#fc8b3f"></i><span id="s7v2">1.100 pessoas</span></div></div>
+  <div class="txt" id="s7t" style="top:1150px;font-size:44px;color:#fff;font-weight:700">Encurtar o intervalo com segurança é o que o CBTC entrega.</div>
+  <div class="txt" id="s7n" style="top:1400px;font-size:32px;color:#b9b6e6">Intervalos hipotéticos, só para a conta: o intervalo da M12 não foi divulgado.</div>
+</div>
+
+<!-- 8 · disciplinas -->
+<div class="scene" id="s8">
+  <div class="k">No CETMob</div>
+  <div class="mid" id="s8a" style="top:390px">Automação, sinalização e capacidade se estudam em:</div>
+  <div class="q" id="s8q" style="top:680px">
+    <span>Sistemas Inteligentes de Transporte 1 e 2</span>
+    <span>Introdução ao Controle e Automação</span>
+    <span>Transporte Público de Passageiros</span>
+    <span>Infraestrutura e Operação de Transportes</span>
+  </div>
+  <div class="txt" id="s8t" style="top:1300px;font-size:44px;color:#fff">Você andaria num metrô sem condutor? <span class="o">Comente!</span></div>
+</div>
+
+<!-- 9 · assinatura -->
+<div class="scene" id="s9">
+  <img id="s9logo" src="../assets/CETMob-logo-extenso-horizontal-BRANCO.svg" style="position:absolute;left:90px;top:620px;width:900px">
+  <div class="mid" id="s9h" style="top:1010px;font-size:60px">@ufpel_uergs.cetmob</div>
+  <div class="txt" id="s9t" style="top:1110px;font-size:40px">Mobilidade urbana, toda semana · Fontes na legenda</div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);
+const eio = x => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const fmt = n => Math.round(n).toLocaleString('pt-BR');
+function show(el, t, t0, dur = .35, dy = 40) {
+  const p = eo((t - t0) / dur);
+  el.style.opacity = p;
+  el.style.transform = `translateY(${(1 - p) * dy}px)`;
+}
+function sceneFade(D, t) { document.querySelector('.scene.on').style.opacity = cl((D - t) / .25); }
+
+// estações da cena 2
+(function () {
+  const g = $('s2dots'); let h = '';
+  for (let i = 0; i < 9; i++) { const x = 40 + i * 102.5; h += `<circle class="dot" cx="${x}" cy="110" r="26" fill="#2c2793" stroke="#fff" stroke-width="10"/>`; }
+  g.innerHTML = h;
+  const up = $('s4up'), dn = $('s4dn'); let a = '', b = '';
+  for (let i = 0; i < 3; i++) { a += `<circle class="pu" r="12" fill="#6fb3e3"/>`; b += `<circle class="pd" r="12" fill="#fc8b3f"/>`; }
+  up.innerHTML = a; dn.innerHTML = b;
+})();
+
+const S = {
+  s1: { D: 3.6, f(t) {
+      show($('s1k'), t, 0, .3);
+      show($('s1n'), t, 0, .25, 20);
+      $('s1n').textContent = fmt(44000 * eo(t / 1.1));
+      show($('s1a'), t, .35, .3);
+      show($('s1b'), t, 1.15, .35);
+      show($('s1c'), t, 1.9, .35);
+    } },
+  s2: { D: 3.6, f(t) {
+      show($('s2a'), t, 0, .3);
+      const p = eio((t - .25) / 1.0);
+      const L = $('s2line'); L.setAttribute('x2', 40 + 820 * p);
+      document.querySelectorAll('#s2dots .dot').forEach((c, i) => { const ti = .25 + i * .11; c.style.opacity = cl((t - ti) / .15); });
+      show($('s2e1'), t, .4); show($('s2e2'), t, 1.2);
+      show($('s2s'), t, 1.3, .35);
+      $('s2n1').textContent = Math.round(13 * eo((t - 1.3) / .8));
+      $('s2n2').textContent = Math.round(9 * eo((t - 1.3) / .8));
+      $('s2n3').textContent = Math.round(21 * eo((t - 1.3) / .8));
+      show($('s2c'), t, 2.2, .35);
+    } },
+  s3: { D: 4.0, f(t) {
+      [...$('s3g').children].forEach((g, i) => {
+        const p = eo((t - .05 - i * .32) / .4);
+        g.style.opacity = p;
+        const b = g.querySelector('b'); b.style.transform = `translateX(${(p - 1) * 120}px)`;
+      });
+      show($('s3p1'), t, 1.9); show($('s3p2'), t, 2.4);
+      const hi = $('s3g').querySelector('.hi b');
+      const pulse = t > 2.4 ? 1 + .04 * Math.sin((t - 2.4) * 7) * Math.exp(-(t - 2.4) * 1.2) : 1;
+      hi.style.transform += ` scale(${pulse})`; hi.style.transformOrigin = 'left center';
+    } },
+  s4: { D: 4.0, f(t) {
+      show($('s4svg'), t, 0, .3, 20);
+      const tx = 120 + 260 * eio(t / 4.0);
+      $('s4train').setAttribute('transform', `translate(${tx - 120},0)`);
+      const cx = tx + 30, cy = 280, hx = 450, hy = 120;
+      document.querySelectorAll('#s4up .pu').forEach((c, i) => {
+        const ph = ((t * 1.2 + i / 3) % 1);
+        c.setAttribute('cx', cx + (hx - cx) * ph - 60); c.setAttribute('cy', cy + (hy - cy) * ph);
+        c.style.opacity = t > .4 ? Math.sin(ph * Math.PI) : 0;
+      });
+      document.querySelectorAll('#s4dn .pd').forEach((c, i) => {
+        const ph = ((t * 1.2 + i / 3 + .5) % 1);
+        c.setAttribute('cx', hx + 60 + (cx + 120 - hx - 60) * ph); c.setAttribute('cy', hy + (cy - hy) * ph);
+        c.style.opacity = t > 1.2 ? Math.sin(ph * Math.PI) : 0;
+      });
+      show($('s4a'), t, .35); show($('s4b'), t, 1.2); show($('s4c'), t, 2.1);
+    } },
+  s5: { D: 4.0, f(t) {
+      show($('s5l1'), t, 0, .3); show($('s5a'), t, .05, .3, 20);
+      show($('s5l2'), t, .9, .3); show($('s5b'), t, .95, .3, 20);
+      // bloco fixo: líder avança, seguidor só entra no bloco livre
+      const lead = 500 + 200 * eio(t / 4.0);
+      $('s5t1a').setAttribute('transform', `translate(${lead},0)`);
+      const blk = Math.floor(lead / 225); // bloco ocupado pelo líder (início)
+      $('s5occ').setAttribute('x', blk * 225); $('s5prot').setAttribute('x', (blk - 1) * 225);
+      const fol = Math.max(0, (blk - 1) * 225 - 150 - 10);
+      $('s5t1b').setAttribute('transform', `translate(${Math.min(fol, 60 + 40 * t)},0)`);
+      const f1 = Math.min(fol, 60 + 40 * t) + 150;
+      const g1 = $('s5g1l'); g1.setAttribute('x1', f1); g1.setAttribute('x2', f1 + (lead - f1) * eo((t - .3) / .5));
+      // bloco móvel
+      const lead2 = 500 + 200 * eio(t / 4.0);
+      $('s5t2a').setAttribute('transform', `translate(${lead2},0)`);
+      const f2 = lead2 - 150 - 140;
+      $('s5t2b').setAttribute('transform', `translate(${f2},0)`);
+      const g2 = $('s5g2l'); g2.setAttribute('x1', f2 + 150); g2.setAttribute('x2', f2 + 150 + 140 * eo((t - 1.2) / .5));
+      show($('s5c1'), t, .45); show($('s5c2'), t, 1.4); show($('s5c3'), t, 2.4);
+    } },
+  s6: { D: 4.0, f(t) {
+      show($('s6a'), t, .05); $('s6n').textContent = Math.round(40 * eo(t / .8));
+      show($('s6b'), t, .9); show($('s6c'), t, 1.7); show($('s6t'), t, 2.5);
+    } },
+  s7: { D: 4.0, f(t) {
+      show($('s7f'), t, 0, .3); show($('s7q'), t, .5);
+      show($('s7r1'), t, .9, .3, 20); show($('s7r2'), t, 1.5, .3, 20);
+      const p1 = eo((t - 1.0) / .7), p2 = eo((t - 1.6) / .7);
+      $('s7i1').style.width = (560 * p1) + 'px';
+      $('s7i2').style.width = (420 * p2) + 'px';
+      $('s7v1').textContent = fmt(1467 * p1) + ' pessoas';
+      $('s7v2').textContent = fmt(1100 * p2) + ' pessoas';
+      show($('s7t'), t, 2.3); show($('s7n'), t, 2.6);
+    } },
+  s8: { D: 3.6, f(t) {
+      show($('s8a'), t, 0, .3);
+      [...$('s8q').children].forEach((c, i) => show(c, t, .45 + i * .3, .3, 30));
+      show($('s8t'), t, 1.9);
+    } },
+  s9: { D: 3.0, f(t) { show($('s9logo'), t, .05); show($('s9h'), t, .4); show($('s9t'), t, .7); } },
+};
+window.render = (id, t) => {
+  document.querySelectorAll('.scene').forEach(s => s.classList.toggle('on', s.id === id));
+  document.querySelector('.scene.on').style.opacity = 1;
+  S[id].f(t);
+  if (id !== 's9') sceneFade(S[id].D, t);
+};
+window.SCENES = Object.fromEntries(Object.entries(S).map(([k, v]) => [k, v.D]));
+</script>
+</body></html>
