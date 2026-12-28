@@ -1,0 +1,55 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: R; src: url('file:///usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf'); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #2c2793; }
+body { font-family: R, sans-serif; color: #fff; position: relative; }
+.bars { position: absolute; top: 0; right: 96px; display: flex; gap: 18px; align-items: flex-start; z-index: 5; }
+.bars i { display: block; width: 28px; border-radius: 0 0 8px 8px; }
+.scene { position: absolute; inset: 0; display: none; }
+.scene.on { display: block; }
+.k { position: absolute; left: 90px; top: 300px; font-size: 38px; font-weight: 700; letter-spacing: 4px; color: #fc8b3f; text-transform: uppercase; }
+.big { position: absolute; left: 90px; right: 90px; font-size: 118px; font-weight: 800; line-height: 1.02; letter-spacing: -2px; }
+.mid { position: absolute; left: 90px; right: 90px; font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -1px; }
+.txt { position: absolute; left: 90px; right: 110px; font-size: 48px; line-height: 1.32; color: #dcdaf3; }
+.o { color: #fc8b3f; }
+.b { color: #6fb3e3; }
+.chip { position: absolute; left: 90px; border: 5px solid #fc8b3f; border-radius: 26px; padding: 26px 36px; font-size: 44px; line-height: 1.3; }
+</style><style>
+/* barras horizontais */
+.hb { position: absolute; left: 90px; right: 90px; }
+.hb .lab { font-size: 40px; font-weight: 600; color: #dcdaf3; margin-bottom: 14px; }
+.hb .lab b { color: #fff; font-weight: 800; }
+.hb .tr { height: 70px; border-radius: 35px; background: rgba(255,255,255,.12); overflow: hidden; }
+.hb .tr i { display: block; height: 100%; width: 0; border-radius: 35px; }
+/* grade de trens */
+.grid { position: absolute; left: 90px; width: 900px; display: grid; grid-template-columns: repeat(8, 96px); gap: 22px 16px; }
+.grid i { display: block; width: 96px; height: 46px; border-radius: 14px 14px 8px 8px; position: relative; }
+.grid i::after { content: ''; position: absolute; left: 12px; right: 12px; top: 10px; height: 12px; border-radius: 4px; background: rgba(27,24,73,.45); }
+.leg { position: absolute; left: 90px; right: 90px; display: flex; align-items: center; gap: 30px; }
+.leg i { width: 70px; height: 34px; border-radius: 10px 10px 6px 6px; flex: 0 0 70px; }
+.leg span { font-size: 50px; font-weight: 800; display: block; }
+.leg em { font-style: normal; font-size: 38px; color: #b9b6e6; font-weight: 500; display: block; margin-top: 4px; }
+/* linha do tempo */
+.tl { position: absolute; left: 150px; top: 520px; width: 14px; height: 0; background: #3488c1; border-radius: 7px; }
+.ev { position: absolute; left: 122px; display: flex; align-items: center; gap: 40px; }
+.ev i { width: 70px; height: 70px; border-radius: 50%; border: 12px solid #fff; flex: 0 0 70px; background: #2c2793; }
+.ev div b { display: block; font-size: 64px; font-weight: 800; line-height: 1; }
+.ev div > span { font-size: 40px; color: #dcdaf3; }
+/* fórmula */
+.f { position: absolute; left: 90px; right: 60px; white-space: nowrap; font-size: 68px; font-weight: 800; letter-spacing: -1px; }
+.def { position: absolute; left: 90px; right: 90px; font-size: 40px; line-height: 1.35; color: #dcdaf3; }
+.def b { color: #fff; }
+.def b.o, .hb .lab b.o { color: #fc8b3f; }
+.def b.b, .hb .lab b.b { color: #6fb3e3; }
+</style></head><body>
+<div class="bars"><i style="background:#fc8b3f;height:200px"></i><i style="background:#3488c1;height:150px"></i><i style="background:#fc8b3f;height:95px"></i></div>
+<div class="k" style="top:290px">Post novo no perfil</div>
+<div class="big o" style="top:400px">R$&nbsp;168,8<br>milhões</div>
+<div class="big" style="top:700px;font-size:92px">para manter 40&nbsp;trens nos trilhos.</div>
+<div class="grid" id="g" style="top:950px"></div>
+<div class="txt" style="top:1300px;font-size:46px;color:#fff;line-height:1.25">Manutenção também é capacidade.<br><span class="o" style="font-weight:700">Veja o Reel no perfil ▸</span></div>
+<img src="../assets/CETMob-logo-reduzido-horizontal-BRANCO.svg" style="position:absolute;left:90px;top:1460px;height:80px">
+<script>const g=document.getElementById('g');for(let i=0;i<40;i++){const e=document.createElement('i');e.style.background=i<25?'#fc8b3f':'#6fb3e3';g.appendChild(e);}</script>
+</body></html>

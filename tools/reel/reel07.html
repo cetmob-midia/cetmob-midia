@@ -1,0 +1,174 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: R; src: url('file:///usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf'); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #2c2793; }
+body { font-family: R, sans-serif; color: #fff; position: relative; }
+.bars { position: absolute; top: 0; right: 96px; display: flex; gap: 18px; align-items: flex-start; z-index: 5; }
+.bars i { display: block; width: 28px; border-radius: 0 0 8px 8px; }
+.scene { position: absolute; inset: 0; display: none; }
+.scene.on { display: block; }
+.k { position: absolute; left: 90px; top: 300px; font-size: 38px; font-weight: 700; letter-spacing: 4px; color: #fc8b3f; text-transform: uppercase; }
+.big { position: absolute; left: 90px; right: 90px; font-size: 118px; font-weight: 800; line-height: 1.02; letter-spacing: -2px; }
+.mid { position: absolute; left: 90px; right: 90px; font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -1px; }
+.txt { position: absolute; left: 90px; right: 110px; font-size: 48px; line-height: 1.32; color: #dcdaf3; }
+.o { color: #fc8b3f; }
+.b { color: #6fb3e3; }
+.chip { position: absolute; left: 90px; border: 5px solid #fc8b3f; border-radius: 26px; padding: 26px 36px; font-size: 44px; line-height: 1.3; }
+</style><style>
+/* barras horizontais */
+.hb { position: absolute; left: 90px; right: 90px; }
+.hb .lab { font-size: 40px; font-weight: 600; color: #dcdaf3; margin-bottom: 14px; }
+.hb .lab b { color: #fff; font-weight: 800; }
+.hb .tr { height: 70px; border-radius: 35px; background: rgba(255,255,255,.12); overflow: hidden; }
+.hb .tr i { display: block; height: 100%; width: 0; border-radius: 35px; }
+/* grade de trens */
+.grid { position: absolute; left: 90px; width: 900px; display: grid; grid-template-columns: repeat(8, 96px); gap: 22px 16px; }
+.grid i { display: block; width: 96px; height: 46px; border-radius: 14px 14px 8px 8px; position: relative; }
+.grid i::after { content: ''; position: absolute; left: 12px; right: 12px; top: 10px; height: 12px; border-radius: 4px; background: rgba(27,24,73,.45); }
+.leg { position: absolute; left: 90px; right: 90px; display: flex; align-items: center; gap: 30px; }
+.leg i { width: 70px; height: 34px; border-radius: 10px 10px 6px 6px; flex: 0 0 70px; }
+.leg span { font-size: 50px; font-weight: 800; display: block; }
+.leg em { font-style: normal; font-size: 38px; color: #b9b6e6; font-weight: 500; display: block; margin-top: 4px; }
+/* linha do tempo */
+.tl { position: absolute; left: 150px; top: 520px; width: 14px; height: 0; background: #3488c1; border-radius: 7px; }
+.ev { position: absolute; left: 122px; display: flex; align-items: center; gap: 40px; }
+.ev i { width: 70px; height: 70px; border-radius: 50%; border: 12px solid #fff; flex: 0 0 70px; background: #2c2793; }
+.ev div b { display: block; font-size: 64px; font-weight: 800; line-height: 1; }
+.ev div > span { font-size: 40px; color: #dcdaf3; }
+/* fórmula */
+.f { position: absolute; left: 90px; right: 60px; white-space: nowrap; font-size: 68px; font-weight: 800; letter-spacing: -1px; }
+.def { position: absolute; left: 90px; right: 90px; font-size: 40px; line-height: 1.35; color: #dcdaf3; }
+.def b { color: #fff; }
+.def b.o, .hb .lab b.o { color: #fc8b3f; }
+.def b.b, .hb .lab b.b { color: #6fb3e3; }
+</style></head>
+<body>
+<div class="bars"><i style="background:#fc8b3f;height:200px"></i><i style="background:#3488c1;height:150px"></i><i style="background:#fc8b3f;height:95px"></i></div>
+
+<!-- 1. gancho -->
+<div class="scene" id="s1">
+  <div class="k" id="s1k">Trensurb · Grande Porto Alegre</div>
+  <div class="big o" id="s1a" style="top:420px">R$&nbsp;<span id="n1">168,8</span><br>milhões</div>
+  <div class="big" id="s1b" style="top:720px;font-size:96px">para manter 40&nbsp;trens nos trilhos.</div>
+  <div class="txt" id="s1c" style="top:1130px;font-size:44px">Licitação homologada · DOU de <b style="color:#fff">24/12</b></div>
+</div>
+
+<!-- 2. valor -->
+<div class="scene" id="s2">
+  <div class="k">O que foi contratado</div>
+  <div class="mid" id="s2a" style="top:380px">Manutenção de <span class="o">toda</span> a frota da Trensurb</div>
+  <div class="hb" id="s2b" style="top:650px"><div class="lab">Valor estimado · <b>R$ 181,6 mi</b></div><div class="tr"><i id="s2b1" style="background:#8f8bd6"></i></div></div>
+  <div class="hb" id="s2c" style="top:850px"><div class="lab">Valor homologado · <b class="o">R$ 168,8 mi</b></div><div class="tr"><i id="s2c1" style="background:#fc8b3f"></i></div></div>
+  <div class="chip" id="s2d" style="top:1080px"><b style="font-size:92px;line-height:1">−7,01%</b><br>de desconto sobre o estimado</div>
+</div>
+
+<!-- 3. frota -->
+<div class="scene" id="s3">
+  <div class="k">40 trens, duas gerações</div>
+  <div class="grid" id="s3g" style="top:420px"></div>
+  <div class="leg" id="s3a" style="top:830px"><i style="background:#fc8b3f"></i><div><span>25 · Série 100</span><em>em operação desde março de 1985</em></div></div>
+  <div class="leg" id="s3b" style="top:1000px"><i style="background:#6fb3e3"></i><div><span>15 · Série 200</span><em>adquiridos em 2012</em></div></div>
+  <div class="txt" id="s3t" style="top:1200px;font-size:40px;color:#b9b6e6">Objeto: serviços de engenharia de manutenção do material rodante das duas séries.</div>
+</div>
+
+<!-- 4. linha do tempo -->
+<div class="scene" id="s4">
+  <div class="k">Idade da frota</div>
+  <div class="tl" id="s4l"></div>
+  <div class="ev" id="s4a" style="top:440px"><i style="border-color:#fc8b3f"></i><div><b>1985</b><span>Série 100 entra em operação (mar.)</span></div></div>
+  <div class="ev" id="s4b" style="top:760px"><i style="border-color:#6fb3e3"></i><div><b>2012</b><span>Trensurb compra 15 trens da Série 200</span></div></div>
+  <div class="ev" id="s4c" style="top:1080px"><i></i><div><b class="o"><span id="n4">41</span> anos</b><span>de serviço da Série 100 em 2026</span></div></div>
+</div>
+
+<!-- 5. quem roda mais -->
+<div class="scene" id="s5">
+  <div class="k">Quem roda mais · 2025</div>
+  <div class="mid" id="s5a" style="top:380px;font-size:66px">Quilômetros por trem, em média</div>
+  <div class="hb" id="s5b" style="top:590px"><div class="lab">Série 200 · <b class="b"><span id="n5a">103</span> mil km</b></div><div class="tr"><i id="s5b1" style="background:#6fb3e3"></i></div></div>
+  <div class="hb" id="s5c" style="top:790px"><div class="lab">Série 100 · <b class="o"><span id="n5b">44</span> mil km</b></div><div class="tr"><i id="s5c1" style="background:#fc8b3f"></i></div></div>
+  <div class="chip" id="s5d" style="top:1010px;border-color:#6fb3e3"><b style="font-size:92px;line-height:1">2,3×</b><br>mais quilômetros por trem novo</div>
+  <div class="txt" id="s5t" style="top:1340px;font-size:36px;color:#b9b6e6">Frota inteira: 2,65 milhões de km no ano · Relatório Integrado 2025 da Trensurb</div>
+</div>
+
+<!-- 6. disponibilidade -->
+<div class="scene" id="s6">
+  <div class="k">Manutenção é capacidade</div>
+  <div class="f" id="s6a" style="top:400px">A = <span class="o">MTBF</span> ÷ (<span class="o">MTBF</span> + <span class="b">MTTR</span>)</div>
+  <div class="def" id="s6b" style="top:540px"><b>A</b>: disponibilidade, a fração do tempo em que o trem está apto a rodar<br><b class="o">MTBF</b>: tempo médio entre falhas<br><b class="b">MTTR</b>: tempo médio de reparo</div>
+  <div class="hb" id="s6c" style="top:900px"><div class="lab">Disponibilidade de trens em 2025 · <b class="o"><span id="n6">74</span>% da meta</b></div><div class="tr"><i id="s6c1" style="background:#fc8b3f"></i></div></div>
+  <div class="txt" id="s6t" style="top:1110px;font-size:42px">Segundo o relatório da Trensurb, efeito da enchente de 2024 sobre a manutenção. Trem na oficina não leva ninguém.</div>
+</div>
+
+<!-- 7. lição -->
+<div class="scene" id="s7">
+  <div class="k">Lição de engenharia</div>
+  <div class="mid" id="s7a" style="top:390px">Preventiva aumenta o <span class="o">MTBF</span>. Oficina bem equipada reduz o <span class="b">MTTR</span>.</div>
+  <div class="txt" id="s7t" style="top:760px">Mais trens disponíveis = intervalos menores e mais lugares na hora de pico.</div>
+  <div class="txt" id="s7c" style="top:1040px;font-size:42px;color:#fff">No CETMob, isso é conteúdo de<br><b class="o">Infraestrutura e Operação de Transportes</b> e<br><b class="o">Transporte Público de Passageiros</b>.</div>
+</div>
+
+<!-- 8. assinatura -->
+<div class="scene" id="s8">
+  <img id="s8logo" src="../assets/CETMob-logo-extenso-horizontal-BRANCO.svg" style="position:absolute;left:90px;top:620px;width:900px">
+  <div class="mid" id="s8h" style="top:1010px;font-size:60px">@ufpel_uergs.cetmob</div>
+  <div class="txt" id="s8t" style="top:1110px;font-size:40px">Mobilidade urbana, toda semana · Fontes na legenda</div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);
+function show(el, t, t0, dur = .4, dy = 50) {
+  const p = eo((t - t0) / dur);
+  el.style.opacity = p;
+  el.style.transform = `translateY(${(1 - p) * dy}px)`;
+}
+function count(el, t, t0, n, dec = 0, dur = .9) {
+  const v = eo((t - t0) / dur) * n;
+  el.textContent = v.toFixed(dec).replace('.', ',');
+}
+function grow(el, t, t0, pct, dur = .9) { el.style.width = (eo((t - t0) / dur) * pct) + '%'; }
+function sceneFade(D, t) { document.querySelector('.scene.on').style.opacity = cl((D - t) / .25); }
+// grade de 40 trens: 25 Série 100 + 15 Série 200
+const g = $('s3g');
+for (let i = 0; i < 40; i++) { const e = document.createElement('i'); e.style.background = i < 25 ? '#fc8b3f' : '#6fb3e3'; g.appendChild(e); }
+const S = {
+  s1: { D: 4.0, f(t) { show($('s1k'), t, .05); show($('s1a'), t, .15); count($('n1'), t, .2, 168.8, 1, 1.1); show($('s1b'), t, 1.2); show($('s1c'), t, 2.0); } },
+  s2: { D: 4.4, f(t) {
+      show($('s2a'), t, .1);
+      show($('s2b'), t, .6); grow($('s2b1'), t, .7, 100);
+      show($('s2c'), t, 1.2); grow($('s2c1'), t, 1.3, 100 * 168.83 / 181.56);
+      show($('s2d'), t, 2.3);
+    } },
+  s3: { D: 4.6, f(t) {
+      [...g.children].forEach((c, i) => show(c, t, .1 + i * .04, .3, 20));
+      show($('s3a'), t, 1.3); show($('s3b'), t, 1.9); show($('s3t'), t, 2.7);
+    } },
+  s4: { D: 4.2, f(t) {
+      $('s4l').style.height = (eo((t - .1) / 1.6) * 700) + 'px';
+      show($('s4a'), t, .15); show($('s4b'), t, .8); show($('s4c'), t, 1.45); count($('n4'), t, 1.5, 41, 0, .8);
+    } },
+  s5: { D: 4.8, f(t) {
+      show($('s5a'), t, .1);
+      show($('s5b'), t, .5); grow($('s5b1'), t, .6, 100); count($('n5a'), t, .6, 103);
+      show($('s5c'), t, 1.1); grow($('s5c1'), t, 1.2, 100 * 44.1 / 103.3); count($('n5b'), t, 1.2, 44);
+      show($('s5d'), t, 2.3); show($('s5t'), t, 3.0);
+    } },
+  s6: { D: 4.8, f(t) {
+      show($('s6a'), t, .1); show($('s6b'), t, .8);
+      show($('s6c'), t, 1.7); grow($('s6c1'), t, 1.8, 74); count($('n6'), t, 1.8, 74);
+      show($('s6t'), t, 2.8);
+    } },
+  s7: { D: 4.8, f(t) { show($('s7a'), t, .1); show($('s7t'), t, 1.3); show($('s7c'), t, 2.4); } },
+  s8: { D: 3.0, f(t) { show($('s8logo'), t, .1); show($('s8h'), t, .6); show($('s8t'), t, 1.0); } },
+};
+window.render = (id, t) => {
+  document.querySelectorAll('.scene').forEach(s => s.classList.toggle('on', s.id === id));
+  S[id].f(t);
+  if (id !== 's8') sceneFade(S[id].D, t); else document.querySelector('.scene.on').style.opacity = 1;
+};
+window.SCENES = Object.fromEntries(Object.entries(S).map(([k, v]) => [k, v.D]));
+</script>
+</body></html>

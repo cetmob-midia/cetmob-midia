@@ -1,0 +1,13 @@
+R$ 168,8 milhões para manter 40 trens nos trilhos. Por que manutenção também é capacidade? 🚆🔧
+
+A Trensurb homologou a licitação de manutenção do material rodante de toda a sua frota, com aviso publicado no Diário Oficial da União em 24/12. O valor ficou em R$ 168,8 milhões, 7,01% abaixo dos R$ 181,6 milhões estimados. São 40 trens: 25 da Série 100, em operação desde março de 1985 (41 anos), e 15 da Série 200, da Alstom, comprados em 2012. O prazo do contrato não foi divulgado no aviso.
+
+Quem roda mais: em 2025 a frota percorreu 2,65 milhões de km, e a Série 200 respondeu por 1,55 milhão. Na média, dá cerca de 103 mil km por trem da Série 200 contra 44 mil km por trem da Série 100, ou seja, 2,3 vezes mais (conta nossa, com os dados do Relatório Integrado 2025 da Trensurb). No mesmo relatório, o indicador de disponibilidade operacional de trens ficou em 74% da meta, resultado atribuído aos impactos da enchente de 2024 sobre a manutenção.
+
+Lição de engenharia: disponibilidade A = MTBF ÷ (MTBF + MTTR). MTBF é o tempo médio entre falhas; MTTR, o tempo médio de reparo. A manutenção preventiva aumenta o MTBF, e uma oficina bem equipada, com peças em estoque, reduz o MTTR. Mais trens disponíveis significam intervalos menores e mais lugares na hora de pico: trem parado na oficina não leva ninguém. No CETMob, isso aparece em Infraestrutura e Operação de Transportes e em Transporte Público de Passageiros.
+
+💬 Você sente diferença entre viajar num trem da Série 100 e num da Série 200? Conta pra gente.
+
+Fontes: Diário do Transporte (26/12/2026); Metrô CPTM (24/12/2026), com informações do DOU; Trensurb, Relatório Integrado de Gestão, exercício 2025; Alstom, comunicado de 09/01/2015.
+
+#MobilidadeUrbana #Trensurb #TransportePúblico #Metrô #ManutençãoFerroviária #PortoAlegre #RMPA #EngenhariaDeTransporte #CETMob #UFPel #UERGS
