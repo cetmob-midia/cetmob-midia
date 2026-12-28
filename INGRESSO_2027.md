@@ -45,7 +45,7 @@ Vale tudo o que está no `GUIA_EDITORIAL.md`: identidade visual, tema da quinzen
 
 | Data | Formato | Conteúdo |
 |---|---|---|
-| sáb 02/01 | Carrossel (5 slides) | "40 vagas no CETMob em 2027": o que é o curso (noturno, 3.870 h, Porto Alegre), vagas pela UFPel e pela UERGS via SiSU, as datas-chave (19–23/01; 29/01), onde se inscrever e onde ler os editais. Chamada para salvar o post. |
+| ~~sáb 02/01~~ antecipado: seg 28/12 (post06), a pedido do Fábio | Carrossel (5 slides) | "40 vagas no CETMob em 2027": o que é o curso (noturno, 3.870 h, Porto Alegre), vagas pela UFPel e pela UERGS via SiSU, as datas-chave (19–23/01; 29/01), onde se inscrever e onde ler os editais. Chamada para salvar o post. |
 | sex 08/01 | Carrossel (5 slides) | "Antes de se inscrever: onde estão as regras": quais documentos oficiais ler (edital do SiSU do MEC, editais da UFPel e da UERGS, página do Enem no Inep), o que procurar neles (vagas, ações afirmativas, documentos exigidos, prazos) e onde ficam. Sem comparar as seleções. Lembrete: até 2 opções de curso no SiSU. |
 | qua 13/01 | Reel (25–35 s) | "O que faz um engenheiro de transporte e mobilidade": perfil do egresso e áreas de atuação, pelo PPC e pelo `FATOS_CURSO.md`; aulas à noite, pensado também para quem trabalha; fecha com "inscrições de 19 a 23/01 no SiSU". |
 | ter 19/01 | Reel curto + Story | "Inscrições abertas até 23/01, 23h59": passo a passo (gov.br → acessounico.mec.gov.br/sisu → Engenharia de Transporte e Mobilidade, noturno, com vagas pela UFPel e pela UERGS), remetendo ao edital do SiSU e aos editais das universidades. |
