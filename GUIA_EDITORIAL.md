@@ -17,6 +17,10 @@ Para saber a semana, use `date +%V` no fuso America/Sao_Paulo. Exemplo: a semana
 
 Antes de produzir, leia o `INOVACAO.md`. O post leva a primeira inovação pendente que combina com o formato dele, seguindo as especificações daquele arquivo. Depois da publicação, marque a inovação como feita no `INOVACAO.md`, no mesmo push do `LOG.md`.
 
+## Série Ingresso 2027 (posts EXTRA)
+
+De 02/01 a 29/01/2027, posts de divulgação do SiSU do CETMob saem como EXTRA, fora da cadência, com fatos, calendário e regras próprias em `INGRESSO_2027.md`. A cadência de segunda e quinta continua.
+
 ## Escolha da pauta
 
 - Fato **recente**, dos últimos 7 a 10 dias de preferência, ou um marco iminente: licitação, inauguração, resultado divulgado.
