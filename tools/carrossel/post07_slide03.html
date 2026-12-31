@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- post07, slide 03 animado (inovação 1). Fundo claro do tema da quinzena aplicado por grava_slide.py (argumento "claro").
+     Dados: Kinetic/Sustainable Bus/electrive, 21–23/12/2026 — depósito Halsey Street (Auckland): 88 ônibus, 32 elétricos; recarga simultânea 18 (chão) + 18 (pórtico) = 36. --><html><head><meta charset="utf-8"><style>
+@font-face { font-family: R; src: url('file:///usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf'); font-weight: 100 900; }
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#f6f5fb;font-family:R,sans-serif;color:#1b1849}
+.bars{position:absolute;top:0;right:88px;display:flex;gap:14px;align-items:flex-start}
+.bars i{display:block;width:22px;border-radius:0 0 6px 6px}
+.k{position:absolute;left:88px;top:96px;font-size:30px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#fc8b3f}
+h2{position:absolute;left:88px;right:150px;top:152px;font-size:64px;line-height:1.06;font-weight:800;letter-spacing:-1px;color:#2c2793}
+.big{position:absolute;left:88px;top:300px;display:flex;align-items:baseline;gap:26px;color:#2c2793}
+.big .n{font-size:170px;font-weight:800;letter-spacing:-4px;line-height:1}
+.big .a{font-size:90px;font-weight:800;color:#fc8b3f}
+.big .u{font-size:34px;font-weight:600;color:#3b3870;max-width:300px;line-height:1.2}
+.row{position:absolute;left:88px;right:88px}
+.row .lab{font-size:31px;font-weight:700;color:#2c2793;margin-bottom:12px}
+.row .lab span{font-weight:400;color:#3b3870}
+.track{height:78px;border-radius:14px;background:#e6e4f3;position:relative;overflow:hidden;width:904px}
+.seg{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:flex-end;padding-right:20px;font-size:40px;font-weight:800;color:#fff;white-space:nowrap}
+.leg{position:absolute;left:88px;right:88px;top:1012px;display:flex;gap:34px;font-size:26px;color:#3b3870}
+.leg i{display:inline-block;width:24px;height:24px;border-radius:6px;vertical-align:-4px;margin-right:10px}
+.note{position:absolute;left:88px;right:88px;top:1066px;font-size:31px;line-height:1.38;color:#3b3870;background:#fff;border-left:8px solid #fc8b3f;border-radius:0 14px 14px 0;padding:20px 26px}
+.note b{color:#2c2793}
+.foot{position:absolute;left:88px;bottom:56px;display:flex;align-items:center;justify-content:space-between;right:88px;font-size:26px;font-weight:600;letter-spacing:2px;color:#8a87b8}
+.foot img{height:52px}
+</style></head><body>
+<div class="bars"><i style="background:#fc8b3f;height:150px"></i><i style="background:#3488c1;height:110px"></i><i style="background:#fc8b3f;height:70px"></i></div>
+<div class="k" id="k">Os números do depósito</div>
+<h2 id="h">A recarga simultânea dobrou</h2>
+<div class="big" id="big"><span class="n" id="nA">18</span><span class="a">→</span><span class="n" id="nB">18</span><span class="u">ônibus carregando ao mesmo tempo</span></div>
+<div class="row" id="r1" style="top:545px"><div class="lab">Ônibus no depósito</div><div class="track"><div class="seg" id="s1" style="left:0;background:#2c2793"><span id="t1">0</span></div></div></div>
+<div class="row" id="r2" style="top:695px"><div class="lab">Ônibus elétricos <span>(hoje)</span></div><div class="track"><div class="seg" id="s2" style="left:0;background:#3488c1"><span id="t2">0</span></div></div></div>
+<div class="row" id="r3" style="top:845px"><div class="lab">Vagas de recarga simultânea</div><div class="track"><div class="seg" id="s3a" style="left:0;background:#8fb9dc;color:#1b1849">18</div><div class="seg" id="s3b" style="background:#fc8b3f"><span id="t3">0</span></div></div></div>
+<div class="leg" id="leg"><span><i style="background:#8fb9dc"></i>carregadores no chão (já existiam)</span><span><i style="background:#fc8b3f"></i>novo pórtico</span></div>
+<div class="note" id="nt">Com 36 vagas para 32 elétricos, a recarga já tem <b>folga para a frota crescer</b>.</div>
+<div class="foot"><img src="../assets/CETMob-logo-reduzido-horizontal-COLORIDO.svg"><span>03 / 05</span></div>
+<script>
+const W=904, PX=W/88;
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+const cl=x=>Math.min(Math.max(x,0),1);
+const $=id=>document.getElementById(id);
+function fade(id,t0,d){const a=ease((T-t0)/d);$(id).style.opacity=a;$(id).style.transform=`translateY(${(1-a)*24}px)`;}
+let T=0;
+function render(t){
+  T=t;
+  fade('k',0,0.5); fade('h',0.2,0.6); fade('big',0.5,0.6);
+  // barras
+  $('r1').style.opacity=cl((t-0.9)/0.3); const a=ease((t-0.9)/1.0); $('s1').style.width=Math.max(a*88*PX,100)+'px'; $('t1').textContent=Math.round(a*88);
+  $('r2').style.opacity=cl((t-1.6)/0.3); const b=ease((t-1.6)/0.9); $('s2').style.width=Math.max(b*32*PX,100)+'px'; $('t2').textContent=Math.round(b*32);
+  $('r3').style.opacity=cl((t-2.4)/0.3); $('s3a').style.width=(18*PX)+'px';
+  const c=ease((t-2.9)/1.1); $('s3b').style.left=(18*PX)+'px'; $('s3b').style.width=Math.max(c*18*PX,0)+'px'; $('t3').textContent=c>0.25?('+'+Math.round(c*18)):'';
+  $('nB').textContent=18+Math.round(c*18);
+  fade('leg',2.6,0.5); fade('nt',4.1,0.6);
+}
+render(0);
+</script></body></html>

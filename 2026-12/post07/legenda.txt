@@ -1,0 +1,13 @@
+Recarregar 18 ônibus elétricos de uma vez, com os cabos vindo do teto? ⚡🚌
+
+Em 21/12, a operadora Kinetic apresentou um pórtico de recarga automatizado no depósito central de Auckland (Nova Zelândia), na Halsey Street. Funciona assim: o ônibus estaciona sob o pórtico, sensores identificam o veículo e conferem a posição, e carretéis motorizados descem os cabos de recarga. A recarga é monitorada à distância, e a potência é repartida entre os ônibus conforme a necessidade de cada um e a capacidade elétrica do depósito. Quando a carga termina, os cabos sobem de volta. Segundo a Kinetic, é o segundo sistema automatizado do tipo no país. Fornecedor e potência não foram divulgados.
+
+No slide animado, os números do depósito: 88 ônibus, 32 deles elétricos. O pórtico atende 18 ônibus ao mesmo tempo e, somado aos carregadores no chão que já existiam, leva a recarga simultânea de 18 para 36 veículos. A Auckland Transport tem como meta uma frota de ônibus 100% zero emissão até 2035.
+
+Lição de engenharia: num depósito elétrico, o limite costuma ser a ligação com a rede, não o carregador. Se todos os ônibus puxassem a potência máxima juntos, o pico exigiria uma conexão muito maior; a gestão de carga reparte um limite fixo e dá prioridade a quem sai primeiro ou tem menos bateria. No CETMob, isso aparece em Introdução ao Controle e Automação, Infraestrutura e Operação de Transportes, Transporte Público de Passageiros e Mobilidade Urbana e Sustentável.
+
+💬 Na eletrificação dos ônibus da sua cidade, onde estaria o gargalo: no veículo, no carregador ou na rede elétrica?
+
+Fontes: Kinetic, comunicado (21/12/2026); Sustainable Bus (21/12/2026); EVs and Beyond (21/12/2026); electrive (23/12/2026 e 10/03/2026).
+
+#MobilidadeUrbana #ÔnibusElétrico #Eletromobilidade #TransportePúblico #RecargaInteligente #Auckland #EngenhariaDeTransporte #CETMob #UFPel #UERGS

@@ -1,0 +1,5 @@
+slide01: Capa azul-marinho com a pergunta "Recarregar 18 ônibus elétricos de uma vez, com os cabos vindo do teto?", ilustração de um pórtico de recarga com sensores e cabos descendo sobre dois ônibus, e os destaques: anúncio em 21/12, 18 ônibus no pórtico, meta da cidade em 2035.
+slide02: Quatro etapas do pórtico automatizado: o ônibus estaciona e sensores conferem a posição; carretéis motorizados descem os cabos; recarga monitorada à distância com a potência repartida conforme a necessidade e a capacidade do depósito; ao fim, os cabos são recolhidos. Nota: fornecedor e potência não divulgados.
+slide03: (vídeo) Barras animadas com os números do depósito: 88 ônibus, 32 elétricos e vagas de recarga simultânea indo de 18 para 36 (18 no chão mais 18 no novo pórtico).
+slide04: Olhar de engenharia: o limite é a rede, não o carregador. Exemplo ilustrativo com números hipotéticos de três ônibus repartindo 600 kW conforme horário de saída e bateria, e as disciplinas do CETMob relacionadas.
+slide05: Linha do tempo de mar/2026 (licitação da Auckland Transport) a 2035 (meta de frota zero emissão), pergunta para comentários e fontes.
